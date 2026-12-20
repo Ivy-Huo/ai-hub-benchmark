@@ -1,6 +1,116 @@
 window.AIHUB_DATA = {
   "insights": [
     {
+      "date": "2026-12-20",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "Anthropic 将限制下一代 Opus 参与大模型预训练研究,自 Fable 5.2 起放缓自我进步",
+      "summary": "Anthropic 宣布从下一代 Opus 起,Claude 将拦截预训练数据/分词器/架构/优化器/扩展规律五类研究请求,内部模型豁免;引发前沿安全治理争议。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2566897"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "美民主党拟在新一届国会优先推动 AI 监管立法",
+      "summary": "财联社早报披露,美国民主党计划在新一届国会优先推进 AI 监管立法;同期 FAA 吹哨人称 AI 空管部署令管制员困惑,监管压力上升。",
+      "source": "财联社",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "王毅发布中方支持世界人工智能合作组织六项务实举措,理事会全体会议在沪举行",
+      "summary": "支持成员国训练主权大模型、共建开源生态、提供融资援助与专题培训,推动气象智能预警「妈祖」落地;标志该组织进入实体化运行新阶段。",
+      "source": "财联社",
+      "url": ""
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "tw",
+      "title": "台大 5 年投入 5 亿新台币拚 AI,估算需 85 张高阶算力芯片",
+      "summary": "台大校务会议通过 AI 与数位治理 5 年计划,估需 85 张高阶+23 张中阶芯片;同规格 H200 主机一年由 1000 万涨至约 1950 万元,机房供电散热近满载。",
+      "source": "中央社",
+      "url": "https://www.cna.com.tw/news/ahel/202612190045.aspx"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "华为昇腾 650 AI 服务器全网首拆:14U 机身塞进 8 颗昇腾 950PR",
+      "summary": "开箱视频展示三层抽屉式模块化设计,上下 NPU、中层 CPU;昇腾 950PR 支持 FP4、HBM 112GB 为 H20 的 1.16 倍,单卡算力达 H20 的 2.87 倍。",
+      "source": "快科技·电子工程专辑",
+      "url": "https://www.163.com/dy/article/LEH5DJKH0511CPVM.html"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "厦门起草词元出海新业态措施:企业 AI 研发年最高补 1000 万,支持建模型聚合平台",
+      "summary": "《措施》征意见至 12-25,围绕词元供给/应用/出海生态 11 条;购智能算力最高补 50%、每家年不超千万,模型聚合平台分档最高补 500 万元。",
+      "source": "台海网",
+      "url": "https://www.taihainet.com/news/xmnews/ldjj/2026-12-19/2874335.html"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "global",
+      "title": "美 BIS 将 47 个实体列入实体清单,远程向中国提供 AI 算力成管制理由",
+      "summary": "含中国香港 3 家、中国台湾 10 家及新加坡/马来西亚/印尼多家云商;美方以向关注远程用户提供大量算力为由列入,规则 12-18 生效、12-22 刊登联邦公报。",
+      "source": "同花顺财经",
+      "url": "https://m.10jqka.com.cn/20261219/c683063167.shtml"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "cn",
+      "title": "DeepSeek 公开 3FS 论文:日均服务超 100 万亿 Token,V4-Pro 的 KV 缓存命中率 97.6%",
+      "summary": "3FS 多集群存储 1EiB,划出 100PiB 专放 KV 缓存、300 节点;V4-Flash 命中率均 95.0%、V4-Pro 97.6%,聚合读带宽峰值 10.8TiB/s,以 SSD 替代昂贵内存。",
+      "source": "IT之家·新浪财经",
+      "url": "https://www.163.com/dy/article/LEH8NQOE0511B8LM.html"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "开源动态",
+      "cat": "llm",
+      "region": "na",
+      "title": "Meta 开源 Muse Glimmer 1.5:30B 稠密多模态模型,单张消费级 GPU 可跑百万 Token",
+      "summary": "Apache 2.0 权重,支持工具调用/读屏读文档/重启保留状态,4bit KV 缓存使 32GB 内存支持 1M 上下文;含 DFlash-2 草稿模型与开源 muse-inference 引擎。",
+      "source": "The Decoder·AI Radar",
+      "url": "https://www.tmtpost.com/8246327.html"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "na",
+      "title": "OpenAI 推出 GPT-Live-1.2:原生全双工视频语音模型,支持实时视频与屏幕共享",
+      "summary": "GPT-Live-1.2 将全双工从音频扩展到实时视频,成为 Plus/Pro/Business/Enterprise 默认语音模型,iOS/Android 支持视频与屏幕共享,新增 speech_eagerness 参数。",
+      "source": "AI Top News·OpenAI",
+      "url": "https://aitopnews.wiki/zh-Hans/daily"
+    },
+    {
+      "date": "2026-12-19",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "na",
+      "title": "谷歌发布 Gemini Helium:主打并行子智能体,输出 Token 减 40%、编程成本降 20%~30%",
+      "summary": "Helium 接棒 Hydrogen,100 万 Token 上下文,输入 1.5/输出 7.5 美元每百万 Token 不变;AA 智能指数 v5.1 得 55 分追平 Claude Opus 5.5,单任务成本约其 1/3。",
+      "source": "IT之家·财联社",
+      "url": "https://www.ithome.com/1/044/345.htm"
+    },
+    {
       "date": "2026-12-18",
       "tag": "算力",
       "cat": "ind",
@@ -9457,8 +9567,12 @@ window.AIHUB_DATA = {
     "url": "https://mp.weixin.qq.com/s/JKpGPlIacwD5PAAM7vNpVg"
   },
   "benchmark": {
-    "updated": "2026-12-19",
+    "updated": "2026-12-20",
     "m2Changelog": [
+      {
+        "day": "2026-12-20",
+        "note": "模块二每日检索刷新(窗口 12-19T00:10~12-20T08:47):OpenRouter/硅基流动 note 前置 12-19 动态;新旗舰(Gemini Helium/GPT-Live-1.2/Muse Glimmer 1.5)无可靠全6维评测未入 modelRank,16家目录数与既有6维未改"
+      },
       {
         "day": "2026-12-18",
         "note": "模块二每日检索刷新(窗口 12-18T09:21~12-19T00:03):硅基流动 note 前置 1214 高速版上线;火山引擎方舟 note 前置 Managed Agents 全托管Agent平台;OpenRouter note 前置 Mistral 5 预览定价/1214 端点;16家目录数未改,新模型无可靠全6维评测未入 modelRank,6维未改"
@@ -12211,7 +12325,7 @@ window.AIHUB_DATA = {
         "models": 350,
         "richness": 5,
         "stability": 4,
-        "note": "[2026-12-18] 上线高速版 DeepSeek V4.1 Flash 1214(V4.1-Flash-1017 原地升级,API/价格不变),并行工具调用压缩耗时、强化CUA电脑操控;模型广场另上架 MiniMax-H3、MOSS-Image、GLM-5.3-Flash 等;目录数无官方口径沿用350; [2026-12-16] Xing4.1-Preview(285B/MoE/1M上下文/Apache-2.0)免费期至12-15结束,12-16~12-20 转限时2折计费(硅基流动官方); 2026-08-15 上线 DeepSeek V4 Pro(百万上下文/三档推理强度);开源模型超市350+款,99.95%SLA",
+        "note": "[2026-12-19] 第三方端点统计:Xing4.1-Preview 免费期已至12-15、12-16~12-20限2折;新户赠约16元券至12-31。 [2026-12-18] 上线高速版 DeepSeek V4.1 Flash 1214(V4.1-Flash-1017 原地升级,API/价格不变),并行工具调用压缩耗时、强化CUA电脑操控;模型广场另上架 MiniMax-H3、MOSS-Image、GLM-5.3-Flash 等;目录数无官方口径沿用350; [2026-12-16] Xing4.1-Preview(285B/MoE/1M上下文/Apache-2.0)免费期至12-15结束,12-16~12-20 转限时2折计费(硅基流动官方); 2026-08-15 上线 DeepSeek V4 Pro(百万上下文/三档推理强度);开源模型超市350+款,99.95%SLA",
         "src": "cloud.siliconflow.cn/models"
       },
       "七牛云 AI": {
@@ -12232,7 +12346,7 @@ window.AIHUB_DATA = {
         "models": 430,
         "richness": 5,
         "stability": 4,
-        "note": "[2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
+        "note": "[2026-12-19] 新增4模型(Prime Intellect INTELLECT-4、Meta Muse Glimmer 1.5、Google Gemini Helium、Nex AGI Nex-IC),当日约10次调价;15天内516款模型206次调价、60款单日波动超20%共143次;目录数未臆造下调。 [2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
         "src": "openrouter.ai/models"
       },
       "Portkey": {
@@ -16596,4 +16710,4 @@ window.AIHUB_HISTORY = [
     "note": "修复:localStorage 旧快照覆盖线上最新数据的问题——loadState 改为按数据版本(__ver)校验,版本不符即丢弃本地缓存、以发布数据为准;新增区域维度(8 区域)与 24 条海外/港澳/台/东南亚情报,insights 增至 69 条(版本 2026-07-29.3)"
   }
 ];
-window.AIHUB_DATA_VERSION = "2026-12-19.1";
+window.AIHUB_DATA_VERSION = "2026-12-20.1";
