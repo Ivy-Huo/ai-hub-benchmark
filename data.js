@@ -2,7 +2,7 @@ window.AIHUB_DATA_VERSION = "2026-12-21.1";
 window.AIHUB_HISTORY = [
   {
     "date": "2026-12-21",
-    "note": "每日自动更新(时间窗口 2026-12-20T08:52:13 ~ 2026-12-21T09:18:35,2段,capped=false):新增 15 条动态(12-20×10、12-21×5)。主题:政策(美参院史上最严芯片出口管制法案包含位置追踪/ASML设备管制、国家数据局数据基础设施行动计划含词元工厂与多量纲计费、北京AI安全产业园);模型/eval(DeepSeek V4.1-Flash-1214 登顶SemiAnalysis GDPx成本仅Kimi 1/15、OpenAI称证明BSD秩猜想近900页待核验);开源/技术(华为盘古三大算子开源昇腾加速3.5倍、6G武汉基站内置算力试验);行业资本(OpenAI融资期限5年缩3年、英伟达回应Anthropic限研、a16z美付费家庭6.1%);算力(IDC英伟达在华份额55%→34%/昇腾28%、现代汽车韩国AI中心10万亿韩元5万GPU);词元出海(联通唐雄燕:模式升级至Agent订阅分成);xAI Grok Build加Mac虚拟机/Android模拟器。信源:TechCrunch/彭博/国家数据局/量子位/SemiAnalysis/新浪财经/IT之家/中国经营报/现代汽车/IDC等;GitHub 推送:待执行"
+    "note": "每日自动更新(时间窗口 2026-12-20T08:52:13 ~ 2026-12-21T09:18:35,2段,capped=false):新增 15 条动态(12-20×10、12-21×5)。主题:政策(美参院史上最严芯片出口管制法案包含位置追踪/ASML设备管制、国家数据局数据基础设施行动计划含词元工厂与多量纲计费、北京AI安全产业园);模型/eval(DeepSeek V4.1-Flash-1214 登顶SemiAnalysis GDPx成本仅Kimi 1/15、OpenAI称证明BSD秩猜想近900页待核验);开源/技术(华为盘古三大算子开源昇腾加速3.5倍、6G武汉基站内置算力试验);行业资本(OpenAI融资期限5年缩3年、英伟达回应Anthropic限研、a16z美付费家庭6.1%);算力(IDC英伟达在华份额55%→34%/昇腾28%、现代汽车韩国AI中心10万亿韩元5万GPU);词元出海(联通唐雄燕:模式升级至Agent订阅分成);xAI Grok Build加Mac虚拟机/Android模拟器。信源:TechCrunch/彭博/国家数据局/量子位/SemiAnalysis/新浪财经/IT之家/中国经营报/现代汽车/IDC等;GitHub 推送:成功(data.js commit d24ae6c683、.nojekyll ff6bd79eba、index.html 幂等跳过,Pages rebuild 已触发)"
   },
   {
     "date": "2026-12-20",
