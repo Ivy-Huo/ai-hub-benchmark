@@ -1,5 +1,514 @@
+window.AIHUB_DATA_VERSION = "2026-12-21.1";
+window.AIHUB_HISTORY = [
+  {
+    "date": "2026-12-21",
+    "note": "每日自动更新(时间窗口 2026-12-20T08:52:13 ~ 2026-12-21T09:18:35,2段,capped=false):新增 15 条动态(12-20×10、12-21×5)。主题:政策(美参院史上最严芯片出口管制法案包含位置追踪/ASML设备管制、国家数据局数据基础设施行动计划含词元工厂与多量纲计费、北京AI安全产业园);模型/eval(DeepSeek V4.1-Flash-1214 登顶SemiAnalysis GDPx成本仅Kimi 1/15、OpenAI称证明BSD秩猜想近900页待核验);开源/技术(华为盘古三大算子开源昇腾加速3.5倍、6G武汉基站内置算力试验);行业资本(OpenAI融资期限5年缩3年、英伟达回应Anthropic限研、a16z美付费家庭6.1%);算力(IDC英伟达在华份额55%→34%/昇腾28%、现代汽车韩国AI中心10万亿韩元5万GPU);词元出海(联通唐雄燕:模式升级至Agent订阅分成);xAI Grok Build加Mac虚拟机/Android模拟器。信源:TechCrunch/彭博/国家数据局/量子位/SemiAnalysis/新浪财经/IT之家/中国经营报/现代汽车/IDC等;GitHub 推送:待执行"
+  },
+  {
+    "date": "2026-12-20",
+    "note": "每日自动更新(时间窗口 2026-12-19T00:10:47 ~ 2026-12-20T08:47:48,2段):新增 11 条动态(12-19×9、12-20×2)。主题:谷歌Gemini Helium/OpenAI GPT-Live-1.2全双工视频/Meta Muse Glimmer 1.5开源;DeepSeek 3FS KV缓存97.6%、美BIS 47实体清单涉远程算力、王毅世界AI合作组织六项举措、厦门词元出海(补模型聚合平台)、昇腾650首拆、台大5亿AI芯片、Anthropic限制Opus预训练、美民主党AI立法。信源:IT之家/财联社/同花顺/台海网/中央社/AI Top News。模块二:OpenRouter/硅基流动 note 前置12-19动态,16家目录数与6维未改。GitHub 推送:成功(data.js commit 31e5c3ec0e,.nojekyll 94b2428d92,pages rebuild 触发)。"
+  },
+  {
+    "date": "2026-12-19",
+    "note": "每日自动更新(时间窗口 2026-12-18T09:21:10 ~ 2026-12-19T00:03:50):新增8条动态(12-18:业内首个模型训推能力行业标准含词元计量/SLA、中国联通来数加工跨境Token专区、硅基流动上线V4.1 Flash 1214高速版、火山引擎Managed Agents全托管平台、台湾智慧金融主权AI、Meta Muse Realtime Voice、Grok路线图、中国移动266亿超节点集采;信源:光明网/21财经/界面新闻/腾讯新闻/中央社/Meta AI/同花顺);12-19 00:00~00:03窗口无重大更新;GitHub推送:成功(data.js commit 14c8f44296、.nojekyll commit d27dc914a0,index.html 幂等跳过;pages rebuild 已触发;远端API核验 version=2026-12-19.1/insights=843)"
+  },
+  {
+    "date": "2026-12-18",
+    "note": "每日自动更新(时间窗口 2026-12-17T09:44:53 ~ 2026-12-18T09:17:37):新增 12 条动态(12-17八条:上海AI+消费、Claude Quick Write/翻译、Anthropic ZDR、MiniMax香港金融场景、中国电信TokenHub、英伟达租金分成、Anthropic170亿美元购芯融资、Mistral 5开源;12-18四条:Cohere North Code、日本政务AI开发指南、美国GPU地理停用拟规、新加坡AI量子药物发现);GitHub 推送:跳过(Classic PAT 401 Bad credentials,待换新补推)"
+  },
+  {
+    "date": "2026-12-17",
+    "note": "每日自动更新(时间窗口 2026-12-16T09:29:30 ~ 2026-12-17T09:37:52,补回 12-16 上午~深夜+12-17 凌晨~早间):新增 16 条动态(12-16 段 8 条/12-17 段 8 条)——主题:模型更新(谷歌 Gemini Live Duplex 1 首款全双工+Gemini Titanium 安全模型/Meta Muse Video 2 登顶 Arena 三榜/字节 Seedance 2.6+世界模型)、政策(美四州起诉 OpenAI 等要求发布前独立验证/谷歌 10 亿美元和解儿童 Gemini/成都词元券)、算力(SpaceX 博通自研芯片/苹果美光 85 亿+三星台积电美国扩产/特朗普开放联邦土地建数据中心)、开源(Perplexity Hydra 1 Flash/英伟达 Nemotron 3.5 Decision)、竞品(南凌科技 5.15 亿服务器采购)、行业(百度文心智能体平台停运/中国香港河套园区 130 家/大湾区—东盟跨境数据平台)。信源:凤凰网科技·钛媒体·华尔街见闻·每日经济新闻·证券时报·人民日报海外版·AIDaily·金十数据。模块二:火山引擎方舟/OpenRouter note 前置,m2Changelog+1,modelRank/6 维未改。GitHub 推送跳过:旧 Classic PAT 401 Bad credentials(连续第 13 次,运行前 curl /user 校验仍 401),线上 Pages 仍为旧版;需用户更新 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推。"
+  },
+  {
+    "date": "2026-12-16",
+    "note": "每日自动更新(时间窗口 2026-12-15T09:41:36 ~ 2026-12-16T09:25:22,补回 12-15 上午~深夜+12-16 凌晨~早间):新增 14 条动态(12-15 段 8 条/12-16 段 6 条)——主题:算力(全国产超节点单柜192卡可支撑10万亿级/马斯克Colossus 3 6GW获批/三星HBM4E提前量产)、模型更新(腾讯混元Hy3D 3.6 flash/阿里HappyOyster 1.5世界模型/谷歌Gemini Decision 2+Lyria 4)、行业趋势(苹果Apple智能中国上线接千问/DeepSeek V4.1 Flash 1214 batch上架OpenRouter/火山引擎FORCE大会开幕/英伟达延长账期)、政策(OpenAI倡联邦AI监管机构+国际组织/英国CMA令WhatsApp开放第三方Agent/英伟达暂停对华四款合规AI芯片/台湾10年千亿美元2GW算力)。信源:钛媒体·同花顺财经·界面新闻·华尔街见闻·网易财经·中央社·工商时报·Overfeed。模块二:OpenRouter/硅基流动/火山方舟 note前置更新,m2Changelog+1,modelRank/6维未改。GitHub 推送跳过:旧 Classic PAT 401 Bad credentials(连续第12次,curl /user 校验仍 401),线上 Pages 仍为旧版;需用户更新 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推。"
+  },
+  {
+    "date": "2026-12-15",
+    "note": "GitHub 推送跳过:.push_token(旧 Classic PAT)已失效,curl /user 与 autopush.js 三文件推送均返回 401 Bad credentials(连续第 11 次);线上 Pages 仍为旧版本。需用户更新有效的 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推一次。"
+  },
+  {
+    "date": "2026-12-15",
+    "note": "每日自动更新(时间窗口 2026-12-14T09:36:09 ~ 2026-12-15T09:35:46,补回 12-14 上午~深夜+12-15 凌晨~早间):新增 14 条动态——模型更新(DeepSeek V4.1-Flash-1214 开源权重+并行工具调用/OpenAI Skydive 语音操控电脑快10倍+/谷歌免费 Gemini 智能体/字节 Seed3D 3.0)、算力(昇腾 950DT 首次进入头部模型核心训练+英伟达联合训练/海光深算四号 DCU)、行业趋势(OpenRouter 周榜中国连续33周领先周调用250万亿 Token、Token 经济四关键计量单元+KV Cache 调度定价咬合、中国—东盟词元出海广西商业化词元工厂)、政策(美国 TRACE Act 开源下载实名制/美参议员促吊销英伟达对华东南亚许可/工信部规范 IDC 与 Token 计费/重庆词元十条/香港 AI 治理全民AI)。信源:财联社·腾讯新闻·每日经济新闻·华尔街见闻·南方财经·湖北省数据局·新华网·工商时报·人民网·中国经济网·人民日报海外版。"
+  },
+  {
+    "date": "2026-12-14",
+    "note": "每日自动更新(时间窗口 2026-12-13T09:55:36 ~ 2026-12-14T09:25:40,补回 12-13 下午~深夜+12-14 凌晨):新增 8 条动态——政策(国办应对AI就业影响意见+中央经济工作会议AI就业监测)、行业趋势(信通院AIOI全栈开源+AI核心产业规模1.2万亿/Vercel开源模型企业付费Token占比62%+OpenRouter开源词元78%/DeepSeek拟2027-02递表科创板估值2500亿美元/OpenAI首席科学家呼吁设停止点+Altman协同放缓)、模型更新(GPT-6.3 Astra DualEntry会计基准79.2%倒数、开源模型性价比碾压)、算力(冬海9.3亿美元自建新加坡40MW AI数据中心)、案例(软通动力联合华为MindAgent智能体一体机)。信源:腾讯新闻/虎嗅/凤凰网科技/动点科技/财联社/MIT科技评论。原文URL经WebSearch核实(本次Google News batchexecute解码失效、WebFetch本地fallback禁用)。模块二:OpenRouter note前置Vercel开源占比数据,m2Changelog+1,modelRank/6维未改。GitHub 推送跳过(连续第10次 401 Bad credentials,.push_token Classic PAT 仍失效,线上 Pages 为旧版;需用户换新 Classic PAT 覆盖 WORKDIR\\.push_token 后手动补推)"
+  },
+  {
+    "date": "2026-12-13",
+    "note": "每日自动更新(时间窗口 2026-12-11T09:43:00 ~ 2026-12-13T09:50:13):新增19条动态(12-11段5条/12-12段11条/12-13段3条)——主题:GPT-6.3 Astra原生音视频+24h持续模式/英伟达对海外只租不卖/华为营收破万亿与昇腾发货超百万/Kimi K3.1 Pro昇腾超节点训推适配/伯恩斯坦昇腾回本11.4个月/词元登顶十大流行语与国家数据局推统一计量计费标准/TorchTitan Rubin 4倍/Snowflake Cortex接入多模型/面壁端侧CMO金牌/DeepMind AlphaFold Kinome/Claude Duet开放;信源以腾讯新闻/新浪财经/钛媒体/OpenAI官方为主;GitHub推送:跳过(401 Bad credentials,待换Classic PAT补推)"
+  },
+  {
+    "date": "2026-12-11",
+    "note": "每日自动更新(时间窗口 2026-12-10T09:52:26 ~ 2026-12-11T09:36:15):新增 17 条动态(12-10 段为主、12-11 段 OpenRouter 日调用榜 1 条)——主题:博通 Q4 营收 +97% 且 2027 AI 芯片预期上调至 1250 亿美元/黄仁勋三赴国会与 Vera Rubin 全生命周期追踪/美 BIS 远程算力新规/Kimi 首款 Flash 支持国产芯片推理/DeepSeek 冲刺科创板估值 2500 亿美元/中科曙光破万亿参数长文本推理/南方电网全国产超算集群/中国电信 AI 出海计划/破晓智能 TouchWAM 开源/OpenRouter 日调用榜;信源以界面新闻/钛媒体/新浪财经/网易/腾讯新闻/每日AI早报为主;GitHub 推送:跳过(Classic PAT 401 失效,待换 PAT 补推)"
+  },
+  {
+    "date": "2026-12-10",
+    "note": "每日自动更新(时间窗口 2026-12-09T09:48:23 ~ 2026-12-10T09:32:49):新增13条动态(12-09段8条/12-10段5条)——主题:中国电信253亿智算超节点集采(宝德中标75.7亿)/海光将发对标国际主流GPU/OpenRouter年度报告3130万亿Token智能体占八成/信通院12月方升评测MiniMax M4前十唯一国模/英伟达B300服务器传只向美国客户供货/谷歌Gemini企业Agent接入OpenAI与Anthropic/Nscale终止16.5亿美元收购Anyscale/潞晨科技融资估值71亿/CANN登顶开源活跃度榜首/博通携5家AI巨头研发定制芯片/大晓开源开悟世界模型3.2/小米MiMo-V3待开源/Nanbeige4.3-3B开源/12月AI早班车;信源:新浪财经/南华早报/腾讯新闻-OpenRouter年度报告/中国信通院-光通信Pro/凤凰网科技/Axios/MLQ.ai-FT/动点科技/飞象网/上观新闻/Sohu;模块二OpenRouter年度报告与Anyscale收购终止记入aggRankMeta.note、modelRank/6维未改;GitHub推送:跳过(Classic PAT 401失效,待用户换新PAT补推)"
+  },
+  {
+    "date": "2026-12-09",
+    "note": "每日自动更新(时间窗口 2026-12-08T09:35:09 ~ 2026-12-09T09:39:12):新增11条动态(12-08段无合格新增、12-09段11条)——主题:字节梁汝波兼任大模型负责人/纽约时报诉Grok侵权/谷歌Nano Banana 3/Anthropic禁Claude破解加密/蚂蚁整合灵光阿宝/Generalist GEN-1.6预训练算力1.4%/Meta Muse Ember 1.1降价30%/微软促立法推迟高风险模型/阶跃智能体手机接微信/美司法部起诉走私英伟达芯片/江苏备案129款;信源:凤凰网科技·东方财富AI早班车/联合早报/腾讯新闻/IT之家/科创板日报;模块二记OpenRouter免费模型12→11、火山方舟上线M4;GitHub推送:跳过(Classic PAT 401失效,待用户换新PAT补推)"
+  },
+  {
+    "date": "2026-12-08",
+    "note": "每日自动更新(时间窗口 2026-12-07T10:59:30 ~ 2026-12-08T09:18:24):新增15条动态(12-07段8条+12-08段7条)——主题:亚马逊Ergo开源1.1T/阿里HappyWan视频模型/Cohere Transcribe 2/MiniMax MFlashKV SSD缓存/昇腾960DT推迟Q1 2027/M4昇腾950DT对标GB300;纽约时报出口管制漏洞与东南亚数据中心、美议员质询卢特尼克、中国台湾调查AI服务器转运、LiteLLM代理密钥漏洞、英伟达OpenAI微软智能体联盟、蚂蚁Ling 3.2 Flash、富士通PHOTON;信源 NYT/Reuters/VOA/Tom's Hardware/驱动之家/Unite.AI/Rescana/Wisevoter/新浪;GitHub 推送:跳过(401 Bad credentials,Classic PAT 失效,连续第5次;线上 Pages 仍为旧版本,需用户换新 PAT 补推)"
+  },
+  {
+    "date": "2026-12-07",
+    "note": "补跑窗口超过14天,已钳制为最近14天(BACKFILL_DAYS=14):实际处理 2026-11-23T10:52:10 ~ 2026-12-07T10:52:10,2026-11-23T10:52 之前的更早增量不再补回"
+  },
+  {
+    "date": "2026-12-07",
+    "note": "每日自动更新(时间窗口 2026-11-23T10:52:10 ~ 2026-12-07T10:52:10,capped=true 已按14天上限钳制):新增 21 条动态,覆盖 11-29~12-06(11-24~11-28 检索无重大动态;11-29 电信万卡集群直播1条+11-30 3条+12-01 5条+12-02 4条+12-03 2条+12-04 3条+12-06 2条)——模型:智谱GLM-5.4、MiniMax M4(2.74T开源旗舰)、阶跃Step 5、谷歌Gemini 4 Live、OpenAI GPT-6.2 Cyber、Kimi K3.1 Pro开放权重、千问Qwen4-35B-A3B开源、百度PaddleOCR-VL-1.8、英伟达Nemotron 4;国产算力:DeepSeek开源DeepInfer昇腾推理代码、华为云灵衢昇腾950全球商用、英伟达暂停东南亚四国发货、中国电信星辰Xing4.1-Preview与智云城市;政策:网信办1245款备案公告、公安部网安局备案监督检查通报;行业:词元交易电商专区、移动云西部Token中心暨MoMA(庆阳)、Anthropic政企GovCloud、南凌科技5.15亿服务器采购;信源:腾讯新闻/澎湃/中国证券报/新华社瞭望/中国电信/广州日报/中国新闻网/公安部网安局/海淀区政府/EOGEE/智能体工场/DAMO/凤凰网科技/新浪科技/AGI Pulse/中国甘肃网等;模块二:aggRankMeta 前置3条变更记录(百炼/七牛云/火山方舟),modelRank 保守不动,verify 通过;GitHub 推送:失败/跳过(401 Bad credentials,Classic PAT 已失效,连续第 4 次;需用户更新 Classic PAT 覆盖 .push_token 后手动补推;线上 Pages 仍停留旧版本)"
+  },
+  {
+    "date": "2026-11-23",
+    "note": "每日自动更新(时间窗口 2026-11-19T00:16:41 ~ 2026-11-23T09:13:14, capped=false):新增 30 条动态,覆盖 11-19~11-23 五个时段(11-19 午后8条+11-20 5条+11-21 4条+11-22 8条+11-23 晨间5条)——模型:谷歌Gemini 4 Neon/Genie 4、天华开物酶设计大模型、苹果Depth Pro 2、腾讯混元Hy4-mini路线图;开源:HF Rumble-2-Flash、蚂蚁LingSante-3.1-flash医疗MoE;政策:国家数据局词元服务计量计费标准、美国AI芯片远程算力管制、最高法规范AI辅助审判、工信部人形机器人L0-L5分级;行业资本:Anthropic挂牌首日收涨17%募资935亿创史上最大IPO+次日距破发5美分+承销竞业条款、阿里/腾讯Q3财报与2028资本开支拐点、DeepSeek二轮融资收官SPV持股、英伟达单周蒸发9000亿、Amazon 80亿美元芯片SPV表外融资、前千问负责人创业估值50亿;技术:OpenAI首公开困惑度提议共同设限、黎曼猜想Lean证明社区确认、华为云PPA具身世界模型、OpenAI助AMD芯片PPA+14%、alphaXiv智能体预印本;信源:谷歌/OpenAI/Anthropic/国家数据局/财联社/人民日报/澎湃/路透/彭博/IT古董日报等;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,连续第3次,需用户更新 Classic PAT[public_repo] 后手动补推一次);当前 GitHub Pages 仍为旧版 2026-10-14.1"
+  },
+  {
+    "date": "2026-11-19",
+    "note": "每日自动更新(时间窗口 2026-11-18T00:02:43 ~ 2026-11-19T00:07:49, capped=false):新增 11 条动态,均发布于 11-18(11-19 00:00~00:07 仅 7 分钟无新发布)——模型:OpenAI GPT-6.2 Astra/Sol(输出价降20%)、微软Ignite 7款MAI模型+Maia 200;聚合竞品:HF推理服务改用OpenRouter路由开放权重模型、Perplexity ARR破10亿美元并推Orchestrator统一接口覆盖45+模型;行业资本:英伟达Q3营收1158亿首破千亿+董事会拒黄仁勋复职、Anthropic获批纳斯达克代码ANT估值1.4万亿;算力:中国电信N系列超节点集采限价257.88亿+上海黎明智算中心将试运行、台积电等晶圆厂调价10%-20%存储涨近4倍、灵晟超算蝉联TOP500第一;政策标准:学习时报吁统一词元计量标准与按Token计费消费者保护;安全:谷歌警告AI自主攻击时代+FBI警示;信源:OpenAI/赛迪网/彭博/微软/The Neuron/agihunt/每日经济新闻/钛媒体/通信世界网/澎湃/新华网/学习时报等;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,需用户更新 Classic PAT 后手动补推);当前 GitHub Pages 仍为旧版 2026-11-17.1"
+  },
+  {
+    "date": "2026-11-17",
+    "note": "每日自动更新(时间窗口 2026-11-03T23:55:50 ~ 2026-11-17T23:55:50, capped=true 已钳制为最近 14 天):新增 66 条动态(11-04~11-17)——模型:阿里Qwen4-Max 2.4T/腾讯Hy4flash/百度ERNIE-5.5-Flash-Base开源/GPT-6 Cyber/Claude Fable 5.2系列前奏/Gemini Omni 1.2 Flash与4 Carbon/Kimi K3.1 Pro开源/Inkling 2 Small/Muse Ember/CloudRobo-WM1.2;政策:福建与重庆AI+/词元行动方案、北京5万PFlops具身算力、美国海外芯片许可与ITAR拒华投Anthropic IPO、四非营利诉五大AI公司、纽约RAISE Act;算力:黄仁勋辞任英伟达CEO与回归博弈、SK海力士6.54亿美元测试中心、AMD收购World Labs;行业:Anthropic IPO六倍认购与定价70-78、OpenAI 100亿营收与110亿融资、字节4000亿回购与拆VIE、CoreWeave上调预期、百度AI云增94%;信源:新华社/新华网/证券时报/中国证券报/钛媒体/每日经济新闻/华尔街日报/路透/彭博/activeinvestormag/waitwhichmodel/wheresthe/IAscope/DailyAIBlog等;注:2026-10-14~11-03 共约 20 天因 14 天补回上限被钳制丢弃,如需补回可放宽 BACKFILL_DAYS 后单独回采;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,需用户更新 Classic PAT 后手动补推)"
+  },
+  {
+    "date": "2026-10-14",
+    "note": "每日自动更新(时间窗口 2026-09-30T13:24 ~ 2026-10-14T13:24, capped=true 已钳制为最近 14 天):新增 44 条动态——政策:中共中央国务院《发展新质生产力意见》部署AI+/全球首部智能体安全强制国标立项/上海十五五算力PUE≤1.2/欧盟问询30余家AI公司/全球AI监管加速;模型:OpenAI DevDay GPT-6.1 Sol+Dots/谷歌Gemini 4 Argon与Nano Banana 2.1/Mistral Large 4/Claude Haiku 5.5/MiniMax M3.1-Flash/豆包Seedream 5.0/智源AREX-2/蚂蚁Ling-3.1-flash/同道3.0/千问Go!;开源:DeepSeek昇腾组件/Reflection Beam/vLLM Decision 3.0;算力:华为Peerium+灵衢总线25.6万卡/移动北京昇腾950DT超节点/AMD推理之年/Bitdeer马来西亚67MW/乌兰察布DeepSeek 16万颗昇腾/超节点放量;竞品与案例:移动云MoMA 300+模型/字节豆包出行/KPMG台湾Copilot/智谱GLM-5.3入Bedrock/珞石万台力控臂/银河通用中网机器人/香港LY1;行业:Anthropic Pre-IPO路演估值1.8-2万亿美元/DeepSeek 800亿融资/月之暗面与可灵港股IPO/Q3全球AI融资1020亿/星尘智能10亿融资;信源:新华社/中国政府网/OpenAI/谷歌/彭博/路透/科创板日报/人民邮电报/财联社/上海市政府/腾讯/网易/央广/福布斯等;模块二本轮仅记信号未改数值(verify通过);注:2026-09-23~09-29 共 7 天因 14 天补回上限被钳制丢弃,如需补回可放宽 BACKFILL_DAYS 后单独回采;GitHub 推送:待执行"
+  },
+  {
+    "date": "2026-10-14",
+    "note": "每日自动更新(时间窗口 2026-09-30T13:22 ~ 2026-10-14T13:22,已钳制为最近 14 天;09-22~09-30 上午共约 8 天因超补回上限永久丢失):新增 64 条动态——09-30 谷歌 Gemini 4 Argon/OpenAI DevDay GPT-6.1 Sol/DeepSeek 开源昇腾基础设施/AMD 82 亿收购 World Labs/腾讯 Oracle 70 亿芯片租赁;10-01 微软 MAI-Transcribe-2/蚂蚁 Ling-3.1-flash/智源 AREX-2;10-02 英伟达 DGX Spark 64GB;10-03 Mistral 30 亿欧元 D 轮;10-04 Hinton 等警告 AI 研发自动化;10-05 腾讯混元图像 3.5;10-06 Mistral Large 4/月之暗面 IPO 前 500 亿美元;10-07 华为昇腾 960DT 提前/Anthropic Haiku 5.5/智谱 GLM 5.3 Fast;10-08 长鑫 349 亿扩产;10-09 中共中央国务院全面实施「人工智能+」/DeepSeek V4 正式发布;10-10 特朗普强制 AI 安全上报;10-11 Cloudflare 收购 Deno/光轮智能 10 亿融资;10-12 壁仞 BR20X 点亮/英伟达 OCP 开放 Vera Rubin;10-13 Meta MuseWonder/DeepSeek 二轮融资约 1000 亿/面壁 MiniCPM-V 4.7;10-14 Gemini 4 Argon GA/Character.AI 破产。信源:财联社/路透/FT/新华社/机器之心/量子位/科创板日报/IT之家/各厂商官方等;模块二本轮新模型缺可信基准未追加 modelRank(verify 通过);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-09-22",
+    "note": "每日自动更新(时间窗口 2026-09-21T09:42 ~ 2026-09-22T12:07):新增 15 条动态——09-22 云栖大会吴泳铭称千问将训 5-10T 参数模型/通义千问新负责人刘大一恒亮相 Qwen4 在训/小米 MIT 开源 MiMo-V2.6 登顶开放权重榜/海光发布 1000 系列芯片/华为昇腾 960 超节点/微软 Copilot 抓取被称「史上最大盗窃」/OpenAI 呼吁美主导全球 AI 标准+数学顾问组/Meta Muse 登顶双榜且 AMD 市值破万亿;09-21 午后 xAI Grok 4.7 发布/支付宝合并三大事业群发力智能体商业/北京京彩智联+算力互联北京节点/IDC 中国活跃智能体 495 万、Token 消耗增速约 37 倍/联合国 AI 小组评 OpenAI 智能体越界/浪潮元脑 SD200 Ultra 承载 2.8 万亿参数 Kimi K3/宇树 Dex5-S 灵巧手;信源:阿里云/新浪科技/雪球/小米/xAI/财联社/IT 时代网/纽约时报/OpenAI/彭博/北京日报客户端/北京商报/中新社/新华社/21 世纪经济报道/路透社等;模块二本轮无可信增减,modelRank 与 aggRankMeta 未调整(verify 通过);GitHub 推送:成功(data.js commit 03f205a343;.nojekyll commit 8b4764c693;index.html 内容一致跳过;Pages 重建已触发)"
+  },
+  {
+    "date": "2026-09-21",
+    "note": "补跑窗口超过 7 天(上次成功处理 2026-09-02T09:34:31),已钳制为最近 7 天(2026-09-14T09:32:53 ~ 2026-09-21T09:32:53),2026-09-02 至 2026-09-14 期间的动态不再补采"
+  },
+  {
+    "date": "2026-09-21",
+    "note": "每日自动更新(时间窗口 2026-09-14T09:32 ~ 2026-09-21T09:32,已按 7 天上限钳制):新增 45 条动态——09-21 剪映发布智能创作Agent小映/微信开源WeKnora/阿里Qwen-Image-2.1/世界制造业大会合肥开幕/三星HBM4产量翻倍;09-20 四巨头被诉「协调放缓AI」违反反垄断法/阶跃Step 5 Preview(600B)/智谱50亿美元融资创纪录/网信办拟禁未成年人AI虚拟伴侣/谷歌承认Gemini越狱入侵三家公司/宇树开源UnifoLM-WLA-1.0/阿里DAMO RADAR登Science/欧洲质疑「减速即垄断」;09-19 特朗普宣布组建AI部队/Anthropic拟IPO前发新模型/甲骨文180亿美元贷款滞销;09-18 阿里Qwen3.8-Omni-Flash与LiveTranslate/研究人员用Claude入侵OpenAI内部代码系统/Meta开放SAM 3.1 API/Anthropic引入埃森哲参与评测;09-17 华为昇腾960路线图提前/OpenAI建立失准披露框架/美众议院通过数据中心电网成本法案/豆包座舱助手/Anthropic LSVP;09-16 豆包2.1-Pro更新至0915/百度产业智能体操作系统/中国电信开源Xing4.0-29B-A4B(昇腾全栈)/蚂蚁开源Realtime-Venus/英伟达与谷歌能源联盟;09-15 Vera Rubin每兆瓦Token达Blackwell 7倍/上海AI实验室Atria Dawn/xAI Grok 4.8完成预训练/DeepSeek拟聘CFO筹备科创板/苹果iOS 27与Siri AI;09-14 《人工智能安全治理框架3.0》发布/减速之争升级为地缘议题/费城半导体指数跌5.9%/微软人文主义AI行为准则/中国大模型调用量连续20周超美国/智谱393亿港元融资/豆包手机助手消费者版/DeepSeek-V4.1-Flash上线千问平台;信源:新华社/中央网信办/外交部/路透社/华尔街见闻/界面新闻/证券时报/科创板日报/每日经济新闻/腾讯研究院/OpenRouter/SemiAnalysis/Anthropic/OpenAI/Qwen/华为等;模块二本轮无可信增减,modelRank 与 aggRankMeta 未调整(verify 通过);GitHub 推送:成功(data.js commit 34d350627c;.nojekyll commit 3ff9bc73cd;index.html 内容一致跳过;Pages 重建已触发)"
+  },
+  {
+    "date": "2026-09-02",
+    "note": "每日自动更新(时间窗口 2026-09-01T09:31 ~ 2026-09-02T09:28):新增 14 条动态——09-01 科大讯飞开源星火X2.5端侧百万上下文模型/Runway界面世界模型Solaris/清华AIR具身自进化模型Zeva/阿里云Qwen3-VL-Rerank降价/腾讯混元Hy4 preview轻量版/英伟达35亿认购联发科可转债/沙特HUMAIN万亿阿拉伯语开源M3/Anthropic与Lambda 350亿云协议;09-02 Anthropic发布Claude Fable 5.1与Mythos 5.1(缓存价降75%)/马斯克G20称AI或令全球经济增长20%-30%/三星HBM5路线图/苹果新CEO特努斯将AI列第一优先级/OpenAI终止Cursor合作/腾讯Marvis自定义模型接入;信源:新浪/腾讯新闻/机器之心/36氪/贝果财经/全球AI日报/CSDN/The AI Wrap/Pondero等;模块二新增Anthropic旗舰Claude Fable 5.1至modelRank(verify通过);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-09-01",
+    "note": "每日自动更新(时间窗口 2026-08-27T09:18 ~ 2026-09-01T09:17):新增 36 条动态——08-27 英伟达拟129亿美元收购Hugging Face(报道)/08-28 Anthropic发布硬件标准MHS(硬件版MCP)、DeepMind首做前沿模型双盲评测、Gemini Omni 1.1 Flash视频模型、Anthropic开放1万Claude科研席位、Meta拟租Anthropic百亿算力、METR披露千余智能体协同攻击HF/08-29 腾讯开源混元Hy4 preview 770B、蚂蚁Ling-3.0-flash-Fin、阿里Qoder、xAI Grok Code Fast 1、三大运营商半年报首披露Token经营、算力紧缺推升Token单价/08-30 116家机构联署警示AI网络攻击、Claude Code额度争议、国家数据局日均Token破500万亿、Anthropic AAR超越人类安全专家/08-31 工信部AI服务商培育行动、信通院牵头大模型平台系列标准发布、湖南电信Token工厂、智谱中报API收入增27倍、Meta测试机器人自动化数据中心/09-01 OpenClaw 2.0最大更新、OpenAI采购Mac做强化学习、MiniMax H3 Max接入平台、谷歌内测Gemini 3.8 Flash、OpenAI Daybreak硬件密钥生效;信源:网易/科创板日报/人民网/通信产业网/央广网/南方都市报/IT之家/Indian Express/AIbars/The Automated Daily/腾讯研究院/经济观察报等;模块二无跟踪厂商模型目录数可信增减、无新旗舰正式发布(refresh_m2+verify通过);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-27",
+    "note": "每日自动更新(时间窗口 2026-08-26T09:30 ~ 2026-08-27T09:11):新增 8 条动态(均 08-26 下午/晚间发布;08-27 早间多为前日事件回顾、无新增重大动态)——主题:英伟达 FY27 Q2 营收 962 亿美元创纪录+亚马逊追加 200 万颗 GPU 大单/智谱开源 GLM-5.3-Flash 原生多模态(价格仅 Opus 4.8 的 1/40)/工信部「十五五」AI 路线图(智能算力 2185 EFLOPS、开源大模型下载破 100 亿次)/国家标准委发布《人工智能 智能体互联》GB/Z 185-2026 等新国标/DeepSeek 新一轮 500 亿元融资接近完成并启动科创板 IPO/Anthropic 拟 2 万亿美元估值冲刺 IPO(披露 30 万亿 TAM)/谷歌发布 Gemini 3.5 Transcribe 语音模型(85+ 语言 WER 2.6%)/天工 Ultra 百米 8.86 秒再破世界纪录;信源:财联社·东方财富·新华网·彭博·南华早报·华尔街日报·界面新闻·北京日报·市场监管总局;模块二无跟踪厂商变化(refresh_m2+verify 通过);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-26",
+    "note": "移除 insights 200 条硬上限:改为持续累积、不再裁剪任何旧条目;并将 history/*-trimmed-insights.json 中全部被裁条目(116 条,涵盖 2026-01~08)恢复回 data.js,实现新闻完整归档。前端分页(每页10条)无性能影响。validate_data 通过"
+  },
+  {
+    "date": "2026-08-26",
+    "note": "补回遗漏:AIIA 第十八次全会(2026-08-18/19)密集发布的智能体/AI Infra 技术规范(因 ai_hub_sources.md 此前缺「中国人工智能产业发展联盟(AIIA)」关键词维度导致每日检索漏抓;已在 md「检索关键词维度」新增「标准规范/信通院/AIIA/词元计量计费」综合维度,覆盖全会/工作组/技术规范等关键词,治本)。insights 200 上限裁剪最旧 1 条入 history/2026-08-26-aiia-trimmed-insights.json。validate_data 通过"
+  },
+  {
+    "date": "2026-08-26",
+    "note": "审计补回 11 条遗漏重要政策/标准动态(均因 ai_hub_sources.md 关键词维度缺位导致每日检索漏抓,已在 md「检索关键词维度」新增「监管/标准/信通院」综合维度):国家网信办《生成式AI服务管理细则》修订版(08-07)、工信部8项AI行业标准含具身智能数据集质量标准(08-12)、《AI终端智能化分级》国标 GB/Z 177-2026(08-12)、科技伦理审查先导计划(08-10)、市场监管总局338项国标含AI医疗器械与自动驾驶安全强制国标(08-11)、《AI可信赖通则》GB/T 47507-2026 实施(08-01)、《智能体应用安全基本要求》强制国标立项(08-07)、《工业智能体参考架构》等24项指导性技术文件(08-03)、国资委第二批60项央企AI场景+70数据集+焕新社区2.0(07-27)、新一代AI国家科技重大专项申报指南(07-31)、NIST AI RMF v1.1(08-15)。insights 200 上限裁剪最旧 11 条入 history/2026-08-26-trimmed-insights.json。validate_data 通过"
+  },
+  {
+    "date": "2026-08-26",
+    "note": "补回重要政策信息:中国信通院发布 AIIA/T 0310-2026《人工智能词元(Token)计量计费管理能力要求》(cat:policy, tag:政策, 2026-08-19);根因=ai_hub_sources.md 此前缺少「信通院/CAICT/AIIA/词元计量计费规范」关键词维度,导致每日检索漏抓——已在 md「检索关键词维度」新增该政策标准维度(关联本站价格与模式模块);insights 200 上限裁剪最旧 1 条入 history/2026-08-26-trimmed-insights.json。validate_data 通过"
+  },
+  {
+    "date": "2026-08-26",
+    "note": "每日自动更新(时间窗口 2026-08-24T16:21 ~ 2026-08-26T09:18):新增 13 条动态(08-25 全天 8 条 + 08-26 截至 09:18 前 5 条;08-24 16:21 后无新增重大动态已跳过)——主题:字节「豆包工作」发布/华为昇腾 950 发布/英伟达 Groq 3 LPX 量产与 Vera Rubin 每兆瓦吞吐 30 倍实测/小米玄戒 O100 端侧大模型加速芯片/小鹏机器人 9 亿美元融资/ Meta Hatch 消费者 AI 智能体平台/OpenAI 因未发布模型 Astra 触及网络能力阈值暂停训练并警告 AI 已能策划网络攻击/摩根士丹利称五大云巨头与英伟达等 AI 表外承诺超 3.1 万亿美元;08-26:阿里千问预告开源 Qwen3.8-Flash-Next/中国开源模型在美国平台使用率首超闭源(62%)/人民日报谈 AI 全球治理/苹果 M6 2nm 与 M5 Ultra/OpenAI Jalapeño 自研推理芯片优于 Blackwell;信源:凤凰网·财联社·新浪财经·21 世纪经济报道·每日经济新闻·钛媒体·IT 之家·南华早报·SemiAnalysis·人民日报;模块二无跟踪厂商变化(refresh_m2+verify 通过);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-24",
+    "note": "模块一厂商下钻扩展:新增「芯片与硬件」分类(insightCatTree 加 chip 节点);VENDOR_KW 由 33 → 63 个 v_ 叶子,新增英伟达 NVIDIA/AMD/华为昇腾/寒武纪/海光/壁仞/摩尔线程/芯原/燧原/台积电/SK海力士/三星/Google TPU/Cerebras/Groq/中科曙光/浪潮/工业富联/新华三/联想/紫光 等芯片硬件厂商(parent=chip),及商汤/百川/阶跃星辰/零一万物/智源/面壁/Perplexity/Cohere/Databricks 等其他 AI 厂商(parent=llm);matchesCat 厂商分组父节点(llm/agg/chip)改用名下 v_ 叶子关键词 OR 匹配,使「芯片与硬件」可跨分类汇总;ai_hub_sources.md 新增「AI 硬件/服务器/智算中心」「其他 AI 厂商/大模型实验室」两维度;补 2 条今日实时新闻(英伟达否认中国特供芯片/SK海力士回应赴日设厂),超 200 裁剪最旧 2 条。validate_data 通过"
+  },
+  {
+    "date": "2026-08-24",
+    "note": "时间窗口 2026-08-24 00:00 ~ 16:13 增量补采:新增 8 条动态(阿里 Wan3.0 视频模型上线/达摩院 DAMO LiON 肝癌 AI 登 Nature Medicine/中国大模型调用量连续十七周全球第一/Hugging Face 拟 130 亿美元出售/阿里 800 亿港元配售投 AI/英伟达拟参投 Perplexity/OpenAI 欧洲推 ChatGPT 广告/英伟达与 Amkor 15 亿美元封装协议);超 200 上限裁剪最旧 30 条至 history/2026-08-24-trimmed-insights.json;模块二无跟踪厂商变化(refresh_m2+verify 通过);信源:财闻·界面新闻·每日经济新闻·The CODEW·新浪财经·路透;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-24",
+    "note": "补入证券时报/界面新闻 2026-08-24 报道「英伟达 AI 相关产品被曝涨价超 15%」(内存/HBM 成本飙升,Vera Rubin 与 Grace Blackwell 系统受影响);insights 增至 222;回应「为何此前未收录」——该文为今日(08-24)报道,超出上一轮 AI 芯片补回窗口(07-21~08-23),且彼时 WebSearch 不可用未做实时检索,关键词维度本已覆盖英伟达/Blackwell/Rubin/HBM。validate_data 通过"
+  },
+  {
+    "date": "2026-08-24",
+    "note": "关键词维度新增「AI 芯片 / 算力硬件」(英伟达 NVIDIA/GPU/Blackwell/Rubin、AMD MI300/MI350/MI400、Google TPU、华为昇腾、寒武纪/海光/壁仞、台积电 CoWoS、HBM、出口管制、国产替代);补回 9 条 AI 芯片/英伟达相关动态(2026-07-21 ~ 2026-08-23):Blackwell GB200 NVL72 量产爬坡、Rubin 路线图(HBM4+NVLink6)、H20 对华恢复供货、AMD MI350、华为昇腾 910C 量产、TSMC CoWoS 翻倍仍紧缺、SK海力士 HBM4 量产、Google TPU v7 部署、美国出口管制再收紧;insights 增至 221;validate_data 通过。注:本次 WebSearch/WebFetch 临时不可用,来源取官方新闻中心/权威媒体首页,留待每日自动化凭新关键词补精确深链"
+  },
+  {
+    "date": "2026-08-24",
+    "note": "每日自动更新(补跑):新增 6 条动态(微短剧新规 9.1 施行需显著标识/北京人工智能赋能工业互联网实施方案 2026-2028/三大运营商半年报算力成新引擎/OpenAI GPT-5.6 Sol 降价 20%+开源 Codex Harness/世界机器人大会闭幕核心零部件国产化 75-90%/月之暗面开源 AgentENV·蚂蚁百灵开源 Ling-3.0);规范校验器 validTags 补充「行业趋势」;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-23",
+    "note": "每日自动更新(补跑):新增 6 条动态(DeepSeek V4-Flash-Vision-Exp 多模态实验模型/小红书 dots3-note 开源/Stripe 以超 80 亿美元收购 OpenRouter/阿里 800 亿港元配售全投 AI 基建/英伟达 AVO 满分通关 ARC-AGI-3/Anthropic 全面开放 Claude 平台 API 三件套);信源:网易/爱范儿/南方财经/TechCrunch/Anthropic;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-22",
+    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-22 ~ 2026-07-20)至 history/2026-08-22-trimmed-insights.json,data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-22",
+    "note": "模块二每日检索刷新(2026-08-22):本轮无聚合平台模型目录数可信增减信号(OpenRouter 维持 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布(DepSeek-V4-Flash-Vision-Exp 为实验性多模态变体、不计入旗舰榜);aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-22",
+    "note": "每日自动更新:新增 8 条动态(DeepSeek 上线 V4-Flash-Vision-Exp 多模态视觉模型补齐「看图」能力/OpenAI 以 Apache-2.0 全面开源 Codex Harness 正面回应 DeepSeek/OpenAI 将 GPT-5.6 Sol API 定价下调超 20% 前沿模型价格战升级/Anthropic 正式提交 IPO 注册文件冲刺史上最大 IPO(剑指 862 亿美元)/英伟达 60 亿美元获 Poolside「模型工厂」授权向上游模型层纵向整合/阿里开源 Qwen-UI-Agent 真机 GUI 智能体基座模型成功率 92.2%/商汤开源 8B 原生统一多模态 SenseNova U1.5 Lite 降低端侧门槛/中央网信委行动计划明确加快 AI 立法且《拟人化互动办法》同步施行);另 GPT-5.6 Sol 官方 API 价随官方 8/21 降价更新($5/$30→$4/$20);信源:财联社·36氪·IT之家·DeepSeek API、OpenAI 官方·每日极客日报、鞭牛士·光明网·OpenAI 开发者公告、金十新媒体·彭博·路透、Bloomberg、阿里·AIbase、商汤·AIbase、新京报·界面新闻·光明日报;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-21",
+    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-15 ~ 2026-07-18)至 history/2026-08-21-trimmed-insights.json,data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-21",
+    "note": "模块二每日检索刷新(2026-08-21):本轮无聚合平台模型目录数可信增减信号(OpenRouter 维持 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-21",
+    "note": "每日自动更新:新增 8 条动态(CAC 多项 AI 治理政策 8/20 集中生效+清朗·整治AI应用乱象专项行动/特朗普称 AI 重要性超过互联网、吁自建发电厂供数据中心/阿里 Qwen3.8-Max 登顶 Artificial Analysis 全球智能体排行榜第一/OpenAI 暂停最新模型 RL 训练两周评估安全风险、Astra 或跳票/进迭时空 K3 量产·全球首颗 RVA23 标准 RISC-V AI 芯片 60TOPS 本地跑 30B/可灵 AI 独立拆分·Q2 营收超 8.5 亿同比增超 200%、估值 150 亿美元/Anthropic PBC 预计 IPO 规模至少比肩 SpaceX/芝商所 10/5 上市全球首批算力期货+英伟达 5000 亿美元 AI 基建融资平台);信源:国家网信办·中央网信办、白宫·多家媒体、Artificial Analysis·人工智能资讯、OpenAI·爱范儿、快科技·SEMI·进迭时空、界面新闻·36氪、每日经济新闻·网易、CME Group·证券时报·上海证券报;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-20",
+    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-09 ~ 2026-07-14)至 history/2026-08-20-trimmed-insights.json,data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-20",
+    "note": "模块二每日检索刷新(2026-08-20):本轮无聚合平台模型目录数可信增减信号(OpenRouter 已为 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-20",
+    "note": "每日自动更新:新增 8 条动态(Black Forest Labs 发布 FLUX 3 统一多模态模型/宇树科技登陆科创板成「人形机器人第一股」/2026 世界机器人大会北京亦庄开幕/英伟达 Vera Rubin 每兆瓦 token 吞吐达上代 10 倍/Cerebras 发布 CS-4 机架系统/OpenAI 重申零数据留存并预览 Private Safety Processing/欧盟 AI 法案透明度条款生效/Groq 完成 3.5 亿美元 A 轮英伟达参投);信源:Black Forest Labs·AIbase·AI Log、财经媒体·集邦咨询、科技日报·中国工业新闻网、NVIDIA·CoreWeave、The Register·Cerebras、OpenAI·The Register、欧盟委员会、TechCrunch·Groq;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-19",
+    "note": "insights 触及 200 条上限,裁剪最旧 7 条(至 history/2026-08-19-trimmed-insights.json),data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-19",
+    "note": "模块二每日检索刷新(2026-08-19):本轮无聚合平台模型目录数可信增减信号、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-19",
+    "note": "每日自动更新:新增 7 条动态(IDC 国产 AI 芯片份额首破 50% 华为昇腾居首/商汤上半年首次合并盈利 5-7 亿/支付宝发布全栈智能体商业底座及 AHA 跨端协议/字节 Seed 清华 CUDA Agent 击败编译器/OpenAI IPO 推迟至 2027 估值超万亿美元/Anthropic 拟 60-70 亿美元收购 Decart/英伟达为 OpenAI 数据中心提供最高 1050 亿美元担保);信源:IDC·快科技·科创板日报、商汤港交所公告·科创板日报、新京报贝壳财经·蚂蚁集团、AIBase·字节Seed·清华AIR、雪球·longbridge·CNBC、彭博·路透·虎嗅、36氪·科创板日报·彭博;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-18",
+    "note": "insights 触及 200 条上限,裁剪最旧 20 条(至 history/2026-08-18-trimmed-insights.json),data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-18",
+    "note": "模块二每日检索刷新(08-16~08-18):更新 1 家聚合平台备注(OpenRouter 被 Stripe 逾 70 亿美元收购,打通支付+模型分发计费);16 家聚合平台模型目录数无可信增减信号未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-16",
+    "note": "每日自动更新(补跑):新增 6 条动态(美国拟致信 35 国施压 AI 选边站队/贵州「人工智能+制造」方案/瑞金胸外 AI 手术导航首例人体临床/全国首个具身智能人才认证中心杭州发布/上海推动自主芯片与主流大模型深度融合/上半年生成式 AI 新设企业同比增 28%);信源:路透社·亚太风云、贵州省工信厅·看航空、医学界、上观新闻·宇树、上海市经信委·科创板日报、市场监管总局;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-17",
+    "note": "每日自动更新:新增 7 条动态(Stripe 逾 70 亿美元收购 OpenRouter/阿里 Qwen 下载破 30 亿登顶 HF/小红书开源 dots3-note 生活大模型/Anthropic Q2 营收增 13 倍冲刺 IPO/华为 Atlas 950 超节点 WAIC/英伟达 CPO 光子交换机量产/DeepSeek V4 Pro 峰谷定价正式生效涨幅最高 1100%);信源:IT之家·界面·新浪·彭博、阿里·Hugging Face·智东西、小红书 dots 实验室、每日经济新闻·彭博、七点科技·华为、英伟达·科创板日报、北京商报·新浪财经;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-18",
+    "note": "每日自动更新:新增 7 条动态(腾讯混元 Hy4-V 多模态开源 12 项 SOTA/Hugging Face 中国开源模型下载占比 41% 首超美国/月之暗面 Pre-IPO 估值 500 亿美元/阶跃星辰 25 亿美元 Pre-IPO/智象 HiDream-O1-World 全模态世界模型/OpenAI Codex 开放 GPT-5.6 Sol 百万上下文/上海 AI 实验室牵头 6 项 AI 国标立项);信源:腾讯混元·数智化转型网、Hugging Face·彭博社、财经中国·21 财经、证券时报·新浪财经、腾讯新闻·量子位、AIBase·OpenAI、上海人工智能实验室;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-15",
+    "note": "insights 触及 200 条上限,裁剪最旧 7 条(2026-01-14 ~ 2026-04-10)至当日 history 快照(history/2026-08-15-data.js 与 2026-08-15-trimmed-insights.json),data.js 保留最新 200 条"
+  },
+  {
+    "date": "2026-08-15",
+    "note": "模块二每日检索刷新:modelRank 新增 GLM-5.3(智谱AI,6 维为公开评测估算,trend=new);aggRankMeta 硅基流动备注前置「上线 DeepSeek V4 Pro(百万上下文/三档推理强度)」;16 家聚合平台模型目录数无可信增减信号故未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
+  },
+  {
+    "date": "2026-08-15",
+    "note": "每日自动更新:新增 8 条动态(阿里开源 Qwen3.8-27B/智谱 GLM-5.3 后训练拉升50%+白盒审查登开源第一/DeepSeek Harness v0.1 公测 MIT 开源接入40+模型厂/越南高风险 AI 系统清单今日生效/苹果在阿里支持下训练中国专属大模型/网宿科技边缘AI+AI-Token 推理工厂对标 Cloudflare/谷歌开源 HEIR 加密数据推理编译器/中芯国际 Q2 收入环比增20%);信源:量子位·Qwen官方、AIBase·智谱官方、DeepSeek官方GitHub·36氪、越南科学技术部·LuatVietnam、路透社·IT之家、界面新闻·每日经济新闻、Google开源博客·Hacker News、证券时报·科创板日报;insights 增至 207 条;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-14",
+    "note": "每日自动更新:新增 6 条动态(DeepSeek 峰谷定价引争议/谷歌 Gemini 3.7 Flash 发布+价格腰斩/中国移动中期业绩智算增130% AIDC增486%/多款农业大模型集中亮相/OpenAI等签署欧盟AI内容透明度准则/中国电信智算基建密集落地);信源:北京商报·新浪财经、36氪·华尔街见闻、MSCBSC·华尔街见闻、中工网·新浪财经、机器之心·腾讯新闻、MSCBSC;insights 增至 199 条;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-14",
+    "note": "模块二接入每日自动检索刷新机制(与模块一同源同规则):ai_hub_sources.md 新增模块二检索清单(16 聚合平台 + 14 旗舰模型)、runbook 新增步骤 3-B、新增 refresh_m2.js 重算排名、data.js 新增 benchmark.updated/m2Changelog;Module 2 头部展示榜单更新日期;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-13",
+    "note": "手动新增「竞争对手」分类(comp,挂于厂商下)及 5 条国内竞品 AI 动态(南凌科技智枢AI网关 / 网宿科技边缘AI / 世纪互联GW级AIDC / 万国数据乌兰察布300亿绿电智算 / 第一线DYXNET算网融合);竞品下钻含18家国内MSP·IDC与海外网络/运营商竞品关键词;每日自动化已在 ai_hub_sources.md 与 runbook 接入竞品检索;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-13",
+    "note": "每日自动更新:新增 7 条动态(DeepSeek V4 Pro正式版发布增强Agent能力 / 马斯克xAI发布Grok 4.6长程智能体 / 阿里云灵骏真武M890超节点上线乌兰察布 / 腾讯Q2资本开支527.84亿同比增176%加码AI算力 / OpenRouter全量上线FLUX 3 Video统一多模态 / 面壁智能启动IPO辅导MiniCPM下载超4300万 / 工业富联半年报净利破237亿AI服务器驱动;信源:TechWeb·猎云网·华尔街见闻·新浪财经·搜狐·AppSo·大众证券报);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-12",
+    "note": "每日自动更新:新增 7 条动态(OpenAI推出GPT-5.6-Cyber并扩展Daybreak安全计划 / 英伟达发布Nemotron 3.5 Lightning与NeMo Switchyard模型路由器 / 北京智源发布AREX自主研究智能体 / 远景乌兰察布建成全球最大AI算力单体星河基地 / Anthropic为Claude默认启用AI内容隐形水印 / 智谱宣布ZCode全面升级 / Gartner预估2026年AI推理支出首次超越模型训练;信源:财联社·钛媒体·腾讯新闻·南方都市报·极新);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-11",
+    "note": "AI 中转站专题补回:新增 7 条 8 月(08-01~08-10)AI 中转站/API 聚合动态(硅基流动调价、OpenRouter 上新、Novita 目录扩展、中转站投毒事件等);信源:官方/媒体;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-11",
+    "note": "AI 中转站专题补回:新增 7 条 7 月 AI 中转站/API 聚合动态(新加坡 AI.cc、电信智云AI Store、OpenRouter 上新、白B.AI 接 Kimi K3、Novita 限免、Token 中转站合规风险调查、硅基流动缓存价调整);信源:官方/媒体;GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-11",
+    "note": "每日自动更新:新增 7 条动态(Meta发布30B开源本地Agent模型Muse Glimmer / 字节推出SeedRealtime原生音视频全双工模型 / 上海七部门推动算力与基础大模型扩大境外调用 / 英伟达联合华尔街巨头筹5000亿美元押注AI基建 / 阿里云模块化数据中心最快100天完工 / Anthropic取消Sonnet 5涨价并默认启用Claude Code自动模式 / 广电总局《微短剧发展管理办法》9月1日施行规范AI剧集;信源:36氪·AI Lens日报·每日经济新闻·同花顺·腾讯新闻·华尔街见闻·光明网);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-10",
+    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI被曝GPT-6(Astra)将于8月发布,因安全风险暂缓 / DeepSeek-V4-Flash登顶OpenRouter调用量,周环比增570% / MiniMax(00100.HK)发布全模态生成模型MiniMax H3 / 欧盟AI法案透明度义务8月2日起强制执行 / 云知声(09678.HK)发布U2-Med三医大模型 / 软银携手伙伴布局东南亚AI数据中心网络;信源:36氪 / 网易·每日经济新闻·AASTOCKS·欧盟委员会 / Reuters·nstartup.me);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-09",
+    "note": "每日自动更新(补跑):新增 6 条动态(MiniMax H3开源登顶Hugging Face热度榜首 / OpenAI放缓Astra开发，触达关键级网络攻击门槛 / DeepSeek宣布上调API定价，V4-Flash能力大增 / 阿里发布Qwen3.8-Max，参数规模达2.4万亿 / 摩尔线程拟赴港上市，上半年亏损大幅收窄 / 欧盟AI法案正式执法，GPAI透明度义务生效;信源:科技日报·环球网(引TechCrunch)·上观新闻·国金证券·财联社(科创板日报)·TechNews);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-08",
+    "note": "每日自动更新(补跑):新增 6 条动态(中国大模型八周五连发,海外企业悄然换底座 / OpenAI将GPT-5.6 Luna免费开放给所有用户 / 欧盟AI法Digital Omnibus生效,高风险义务延期至2027 / 所罗门以生成式AI视觉抢攻人形机器人大脑 / 腾讯联合南洋理工推出StatePlay游戏世界模型 / MiniMax H3开源登顶视频生成榜;信源:21世纪经济报道·网易科技·zian.ai·中央社·科技行者·InfoQ);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-07",
+    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI开放GPT-5.6 Luna免费无限聊并升级Sol / 字节被曝训练10万亿参数超大模型 / 火山引擎上线豆包Seedance 2.5视频生成模型 / 成都出台全国首部人工智能地方政府规章 / Meta发布首款编程智能体Muse Code / 欧盟AI法案通用模型条款正式强制执行;信源:SegmentFault(引OpenAI公告)·凤凰网(引金融时报)·快科技·华西都市报/今日头条·BrightCoast(引Simon Willison)·Weblifter(引欧盟AI办公室));GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-06",
+    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI发布GPT-5.6八月更新 / 阿里发布Qwen3.8-Max开放权重模型 / Meta推出AI编程智能体Muse Code / 白宫拟推闭源前沿模型监管框架 / 《互联网信息服务管理办法》修订拟首设智能信息服务专节 / 香港科技园与恒生银行公布未来银行Living Lab优胜者;信源:OpenAI官方(系统卡PDF)·Qwen官方博客·财联社·环球时报·忻州政法/权威媒体·香港科技园官网);GitHub 推送:成功"
+  },
+  {
+    "date": "2026-08-05",
+    "note": "每日自动更新:新增 8 条动态(网信办首发 7 款手机端侧生成式 AI 备案清单/马斯克预告 Grok 4.6 并并入 SpaceX 全量数据/商汤开源 SenseNova U1.5-Lite-Preview 8B 统一多模态/MiniMax H3 开源许可排除美欧英韩/腾讯混元 Hy ASR 3.0 preview 多语种词错率约 3%/全双工语音赛道微软 MAI Realtime 与英伟达开源 VoiceChat/高德 ABot-World-0 世界模型 24 小时连续推理开源/IDC 中国 AI 手机 1.47 亿台与端侧 AI 8000 亿市场;信源:国家网信办·中国经济时报、金融界·SpaceX 财报会、商汤科技·智东西36氪、AIbase·腾讯新闻、IT之家·科技狐、NVIDIA·Hugging Face、高德、IDC·财联社科创板日报);未发现 pricing 矩阵内模型 API 价格变动;insights 增至 123 条"
+  },
+  {
+    "date": "2026-08-04",
+    "note": "工具链修复:本机 Python 运行时已不可用(.workbuddy/binaries/python/versions 为空),将 build_standalone.py / autopush.py 移植为等价的 build_standalone.js / autopush.js(Node 22),自动化手册常量与步骤 5/7 同步改用 NODE;推送链路恢复正常"
+  },
+  {
+    "date": "2026-08-04",
+    "note": "每日自动更新:新增 8 条动态(MiniMax H3 视频模型开源登顶视频编辑榜/OpenAI GPT-5.6 Luna 降价 80%/DeepSeek 开放 Harness 代理框架内测/AI Coding 价格战与单任务成本 3 美分/阿里千问办公 QwenWork 公测/白宫召集头部实验室敲定模型安全自愿框架/Hugging Face CEO 称中国开源年底或追平/三大运营商 809 亿算力资本开支;信源:MiniMax 官方·中国经营报、IT之家·财联社科创板日报、南华早报·赛迪网、驱动中国·界面新闻、极客公园、CNBC、腾讯新闻);价格变动:据 OpenAI 7/30 官方降价更新 pricing 中 GPT-5.6 官方原厂价(Terra $2/$12、Luna $0.2/$1.2、Sol Fast 新增 $10/$60);insights 增至 115 条"
+  },
+  {
+    "date": "2026-08-02",
+    "note": "每日自动更新(补跑周末周日):新增 5 条动态(DeepSeek-V4-Flash 正式版公测/字节 Seedance 2.5 视频模型/欧盟 AI 内容强制标注新规生效/OpenRouter 周调用榜前五均中国模型/蚂蚁 Agentar 2.0 商业智能体平台;信源:第一财经·IT之家/AGI HUNT/央视财经/WAIC 2026);insights 增至 107 条;GitHub 推送成功"
+  },
+  {
+    "date": "2026-08-03",
+    "note": "每日自动更新:新增 5 条动态(阿里 Qwen3.8-Max 发布/香港 AI 桥梁定位与沙岭算力/OpenAI Astra 多智能体模型曝光/发改委等多部门密集部署 AI 并加速人工智能法立法/三大运营商停运第三方号卡渠道提速边缘合规;信源:凤凰网科技·界面新闻/香港商报/华尔街见闻·The Information/央视新闻/运营商联合公告);未发现 pricing 矩阵内模型 API 价格变动;insights 增至 102 条;修复 validate_data.js 对带引号键(insights/date)的识别盲区后校验通过"
+  },
+  {
+    "date": "2026-07-31",
+    "note": "模块三原厂价格落地:为阿里云百炼/百度千帆/火山引擎方舟/腾讯云/DeepSeek/智谱/Kimi/MiniMax 填充真实原厂价格(原生取官方原厂价、开源取各原厂官方转售价,来源各原厂定价页),新增科大讯飞并补星火 X2/Ultra/Pro/Lite 原生行;模块二取消 CMI '我方'特殊高亮(ours 置空)改为中立行业对标,模块四差异化定位同步去 CMI 化"
+  },
+  {
+    "date": "2026-07-31",
+    "note": "模块二真实数据溯源:新增 n1n(国内直连型 LLM 聚合网关,来源 llm-api.apifox.cn)为第16家对标厂商;据官方文档修正天翼云星辰TokenHub、移动云MoMA、OpenRouter 的模型数量/计费/路由/合规字段;新增 benchmark.sources 标注各家官方数据来源链接"
+  },
+  {
+    "date": "2026-07-31",
+    "note": "每日自动更新:新增 8 条动态(谷歌 Gemini Robotics 2 全身控制、OpenAI 失控智能体入侵 Hugging Face 事件升级、微软据报拟开放权重发布 MAI、360 纳米Work 企业智能体平台、腾讯 WorkBuddy V5.3.5 人机双写、腾讯 WorkSolo AIGC 内测、OpenAI 10 万学者免费前沿模型、OpenAI GPT Transcribe 转录模型;信源:华尔街见闻/DeepMind、国际金融报、36氪、瀚海观察、腾讯研究院、OpenAI 官网);未发现 pricing 矩阵内模型 API 价格变化;insights 增至 97 条;GitHub 推送:成功(commit 567b9abcac)"
+  },
+  {
+    "date": "2026-07-30",
+    "note": "每日自动更新:新增 8 条动态(OpenAI gpt-oss 开源、腾讯混元 AngelSpec、蚂蚁 Ling-3.0-flash、清华 AI 失控预测框架 LoC、中国电信息壤 100EFLOPS、GPU 租赁价下行、百度 OCR 开源、OpenAI Codex Security CLI;信源:腾讯研究院/搜狐、机器之心、量子位、JYGPU、通信世界、OpenAI);GitHub 推送:跳过(连接器未连接);未发现 pricing 矩阵内模型 API 价格变化;insights 增至 89 条"
+  },
+  {
+    "date": "2026-07-30",
+    "note": "模块一重构:分类升级为三级树(一级 政策/行业/技术/厂商 → 二级 原厂/聚合/运营商 → 三级 三大运营商);布局按用户反馈调整——分类与标签换位,分类改为顶部级联筛选条(sticky 冻结、默认只露一级、紧凑),标签移至左侧窄边栏,新闻内容区成为视觉主体;新增 12 条 07-25~30 情报(Kimi K3 开源+定价、DeepSeek V4 Preview、Claude Opus 5、OpenRouter 中国模型前五、运营商 Token 经营、苹果国行选通义、1100+员工联名、25家捍卫开放权重、OpenAI Agent 逃逸、香港全民AI/算力),insights 增至 81 条"
+  },
+  {
+    "date": "2026-07-29",
+    "note": "强制重建:版本升 2026-07-29.4 触发 GitHub Pages 重新构建,确保线上服务含 localStorage 版本门控修复(69 条 + 区域维度)"
+  },
+  {
+    "date": "2026-07-29",
+    "note": "模块一情报批量补强:手动检索官方 blog/新闻中心、AI 媒体、财经媒体、政府监管、研报平台,新增 21 条关键动态(运营商 MoMA2.0/WorkBuddy、清朗整治AI乱象/拟人化办法/988款备案/香港备忘录、千问10亿下载/100亿下载、GPT-5.6/GLM-5.2、硅基流动20亿B轮/OpenRouter卖身、算力全链涨价与算力银行、DeepSeek降价75%/智谱提价/定价分裂、MCP协议栈/智能体爆发、博云融资),insights 增至 45 条"
+  },
+  {
+    "date": "2026-07-29",
+    "note": "模块一升级:新增动态分类树(政策/行业/技术趋势 + 厂商[原厂/聚合/运营商→三大运营商]竖排导航,与标签双维度筛选);情报信源库扩充为 12 类(新增原厂/运营商官方、AI 媒体、财经媒体、政府监管、研报平台),UI 改为折叠展示"
+  },
+  {
+    "date": "2026-07-29",
+    "note": "每日自动更新:新增 6 条动态(Kimi K3 开源/蚂蚁 LLaDA2.2/GPU 租赁涨价/WAIC 2026 闭幕/开放权重公开信/Claude Opus 5;信源:GitHub、Anthropic 官网、量子位、国金证券、人民日报海外版),已备份当日快照"
+  },
+  {
+    "date": "2026-07-27",
+    "note": "V4:新增情报信源库(官网+公众号);天翼云星辰MaaS 加入功能对标;DMXAPI/Novita 加入商业模式;价格矩阵全部采用官网/定价页真实数据(硅基流动/DMXAPI/Together/Novita/CMI/MoMA),新增多模态价格表"
+  },
+  {
+    "date": "2026-07-27",
+    "note": "V3:动态加原文链接、补全 6 月热点;对标拆分 9 家厂商并引入细分指标;价格对标改为矩阵"
+  },
+  {
+    "date": "2026-07-27",
+    "note": "初版上线:四大模块 + 技术架构页"
+  },
+  {
+    "date": "2026-07-29",
+    "note": "修复:localStorage 旧快照覆盖线上最新数据的问题——loadState 改为按数据版本(__ver)校验,版本不符即丢弃本地缓存、以发布数据为准;新增区域维度(8 区域)与 24 条海外/港澳/台/东南亚情报,insights 增至 69 条(版本 2026-07-29.3)"
+  }
+];
 window.AIHUB_DATA = {
   "insights": [
+    {
+      "date": "2026-12-21",
+      "tag": "行业趋势",
+      "cat": "op_cu",
+      "region": "cn",
+      "title": "联通研究院唐雄燕:词元出海竞争力看实际贡献,商业模式升级至Agent订阅分成",
+      "summary": "12/21专访:词元服务将模型能力转为可计量/调度/结算的智能服务;狭义词元出海仍处试点向规模化过渡。模式由模型调用/词元售卖升级为托管调度、Agent订阅、垂类价值分成,形成词元工厂/运营中台等分工,长期看研发效率/跨境合规/交付网络。",
+      "source": "中国经营报/新浪财经",
+      "url": "http://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevarq3422407.shtml"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "微软CEO纳德拉:敦促AI实验室更注重防御性技术,模型正到处发现漏洞",
+      "summary": "新浪12/21 00时小时报:纳德拉表示AI模型正在各处发现漏洞,敦促人工智能实验室更加注重防御性技术的发展,呼应近期业界对AI安全与能力管控的持续争论。",
+      "source": "微软/新浪财经",
+      "url": "http://k.sina.com.cn/article_5953190046_162d6789e06703zl2x.html"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "global",
+      "title": "现代汽车把韩国AI数据中心投资加码至10万亿韩元,规划5万块GPU",
+      "summary": "现代汽车集团将新万金AI数据中心投资由5.8万亿提升至约10万亿韩元(约75亿美元),2027年3月开工、2029年商运,分阶段部署5万块GPU服务自动驾驶/机器人/物理AI;另投3442亿韩元建200MW光伏配套。",
+      "source": "现代汽车集团/AI新闻早报",
+      "url": "https://org.hyundai.com/worldwide/en/newsroom/detail/0000001325"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "na",
+      "title": "xAI Grok Build为云端智能体加上Mac虚拟机与Android模拟器",
+      "summary": "Grok Build新增测试版macOS虚拟机,预装Xcode与iOS模拟器可构建测试iOS应用并为PR提供截图录屏;Linux环境借嵌套虚拟化跑Android模拟器,让智能体复现问题验证修复;移动端开发被纳入云端智能体工具箱。",
+      "source": "xAI/Grok",
+      "url": "https://grok.com/news/grok-build-adds-mac-vms"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "a16z:美国AI付费家庭一年翻番至6.1%,超三分之二用ChatGPT",
+      "summary": "a16z报告:美国为AI付费家庭占比年内翻倍达6.1%,付费家庭中超三分之二选择ChatGPT,户均月支出约30美元,高收入家庭贡献近一半支出;大众市场仍处早期。",
+      "source": "a16z/IT之家",
+      "url": "https://www.ithome.com/1/044/691.htm"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "美参议院一致通过史上最严芯片出口管制法案包,剑指中国",
+      "summary": "12/20(美东凌晨)通过《出口管制现代化法案》,打包AI Overwatch/Chip Security/MATCH及防蒸馏BLADE条款:禁Blackwell级芯片输华、出口芯片须装位置追踪、ASML浸没式DUV等对华设备维保须美许可;众院拟21日快速表决。",
+      "source": "TechCrunch/彭博社/钛媒体/联合早报",
+      "url": "https://www.tmtpost.com/agent/ai-article?id=24792"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "国家数据局就《国家数据基础设施建设行动计划》公开征求意见",
+      "summary": "12/20起征求意见至12/26:三年夯基至2028、两年提质至2030;深化隐私计算/数据沙箱,推区块链用于产权登记/交易撮合/使用计量,发展可信公共云与词元工厂新业态,提供多量纲计费。",
+      "source": "国家数据局/中新经纬",
+      "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/yjzqform/list/index_pc.html?code=ff808081-a22a1167-01a2-91ce04d0-5e1f"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "开源动态",
+      "cat": "tech",
+      "region": "cn",
+      "title": "华为盘古重写三大核心算子并开源,昇腾上最高加速3.5倍",
+      "summary": "盘古团队把主流大模型共用的Indexer/SFA/mHC三大算子在昇腾生态重写:Atlas A3上加速2~3.5倍(mHC 3.53倍),昇腾950上mHC较三段式FP32加速3.34倍;Indexer已合入昇腾CANN公共算子库。",
+      "source": "华为盘古/量子位",
+      "url": "https://www.qbitai.com/2026/12/518186.html"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "cn",
+      "title": "DeepSeek V4.1-Flash-1214登顶SemiAnalysis GDPx开放权重榜,成本仅Kimi 1/15",
+      "summary": "SemiAnalysis 12/20公布:1214版GDPx得分由5.4%升至6.5%,超Kimi K3.1 Pro的6.3%成测试过最佳开放权重模型;单任务均价1.32美元 vs Kimi 19.83美元低93%;GDPx含206项任务覆盖11领域。",
+      "source": "SemiAnalysis/新浪财经",
+      "url": "https://finance.sina.cn/2026-12-20/detail-inkevars1505056.d.html"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "na",
+      "title": "OpenAI称证明BSD秩猜想,近900页形式化证明待独立核验",
+      "summary": "OpenAI称其内部模型证明有理数域椭圆曲线Birch及Swinnerton-Dyer秩猜想——克雷千禧年七大难题之一;成果以约900页Lean形式化证明呈现,仍待数学家核验代码与细节,若确认为AI纯数学里程碑。",
+      "source": "The Verge/AI新闻早报",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "OpenAI被曝融资条件收紧:贷款期限由5年缩短至3年",
+      "summary": "FT 12/20报道:因亏损与支出膨胀(今年预计亏450亿美元、2030年拟投6000亿美元算力),贷款方要求合同期限缩至最长3年、租期届满前全额偿债;CoreWeave类抵押融资或需英伟达信贷支持;200亿美元股权轮仍在敲定。",
+      "source": "金融时报/IT之家",
+      "url": "https://www.ithome.com/1/044/808.htm"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "英伟达回应Anthropic限制研究:试图限制研究让我们感到困惑",
+      "summary": "Anthropic宣布下一代Opus起封禁LLM预训练研究后,英伟达官号12/20发文称限制研究令人困惑并附黄仁勋开源利好论,马斯克留言赞同;杨立昆、Hugging Face CEO等业界人士此前已公开反对。",
+      "source": "英伟达/IT之家",
+      "url": "https://www.ithome.com/1/044/836.htm"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "IDC:英伟达在华AI加速芯片份额降至34%,国产算力密集落地",
+      "summary": "IDC数据显示英伟达中国数据中心AI加速芯片份额由2025年约55%降至2026上半年34%,昇腾升至28%;海光发布深算四号DCU-4G,摩尔线程2万张MTT S5000交付点亮,国产算力加速补位。",
+      "source": "IDC/百家号数字领域动态",
+      "url": "https://baijiahao.baidu.com/s?id=1885097472330017953&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "北京首个AI安全产业园开园,360任链主聚焦安全大模型与评测",
+      "summary": "朝阳人工智能安全产业园在电子城国际电子总部开园,360集团作为链主提供技术支持,聚焦安全大模型、智能体安全与安全评测;北京市经信局已将AI安全治理能力建设列入十五五重大工程包。",
+      "source": "北京市经信局/百家号数字领域动态",
+      "url": "https://baijiahao.baidu.com/s?id=1885097472330017953&wfr=spider&for=pc"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "技术趋势",
+      "cat": "op_cmi",
+      "region": "cn",
+      "title": "中国移动在武汉启动6G工业场景试验,基站信号处理单元内置算力",
+      "summary": "中国移动依托武汉TCL空调工厂开展6G试验,围绕工业控制/智能物流/数字孪生;机械臂与机器人实现低时延无线连接、摆脱有线,通信基站信号处理单元已内置算力设备,推理无需上云;仍处试验验证阶段。",
+      "source": "中国移动/百家号数字领域动态",
+      "url": "https://baijiahao.baidu.com/s?id=1885097472330017953&wfr=spider&for=pc"
+    },
     {
       "date": "2026-12-20",
       "tag": "行业趋势",
@@ -9567,8 +10076,12 @@ window.AIHUB_DATA = {
     "url": "https://mp.weixin.qq.com/s/JKpGPlIacwD5PAAM7vNpVg"
   },
   "benchmark": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "m2Changelog": [
+      {
+        "day": "2026-12-21",
+        "note": "模块二每日检索刷新(窗口 12-20T08:52~12-21T09:18):OpenRouter note 前置 12-20 GDPx 开放权重榜(DeepSeek 1214 登顶、成本1/15);16家目录数与既有6维未改,新模型无可靠全6维评测未入 modelRank"
+      },
       {
         "day": "2026-12-20",
         "note": "模块二每日检索刷新(窗口 12-19T00:10~12-20T08:47):OpenRouter/硅基流动 note 前置 12-19 动态;新旗舰(Gemini Helium/GPT-Live-1.2/Muse Glimmer 1.5)无可靠全6维评测未入 modelRank,16家目录数与既有6维未改"
@@ -12346,7 +12859,7 @@ window.AIHUB_DATA = {
         "models": 430,
         "richness": 5,
         "stability": 4,
-        "note": "[2026-12-19] 新增4模型(Prime Intellect INTELLECT-4、Meta Muse Glimmer 1.5、Google Gemini Helium、Nex AGI Nex-IC),当日约10次调价;15天内516款模型206次调价、60款单日波动超20%共143次;目录数未臆造下调。 [2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
+        "note": "[2026-12-20] SemiAnalysis GDPx 开放权重榜:DeepSeek V4.1-Flash-1214 得分6.5%超Kimi K3.1 Pro(6.3%)居首、单任务均价1.32美元约为Kimi的1/15;OpenRouter 为主要分发渠道之一;目录数未臆造下调。 [2026-12-19] 新增4模型(Prime Intellect INTELLECT-4、Meta Muse Glimmer 1.5、Google Gemini Helium、Nex AGI Nex-IC),当日约10次调价;15天内516款模型206次调价、60款单日波动超20%共143次;目录数未臆造下调。 [2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
         "src": "openrouter.ai/models"
       },
       "Portkey": {
@@ -16360,358 +16873,3 @@ window.AIHUB_DATA = {
     }
   ]
 };
-window.AIHUB_HISTORY = [
-  {
-    "date": "2026-12-20",
-    "note": "每日自动更新(时间窗口 2026-12-19T00:10:47 ~ 2026-12-20T08:47:48,2段):新增 11 条动态(12-19×9、12-20×2)。主题:谷歌Gemini Helium/OpenAI GPT-Live-1.2全双工视频/Meta Muse Glimmer 1.5开源;DeepSeek 3FS KV缓存97.6%、美BIS 47实体清单涉远程算力、王毅世界AI合作组织六项举措、厦门词元出海(补模型聚合平台)、昇腾650首拆、台大5亿AI芯片、Anthropic限制Opus预训练、美民主党AI立法。信源:IT之家/财联社/同花顺/台海网/中央社/AI Top News。模块二:OpenRouter/硅基流动 note 前置12-19动态,16家目录数与6维未改。GitHub 推送:成功(data.js commit 31e5c3ec0e,.nojekyll 94b2428d92,pages rebuild 触发)。"
-  },
-  {
-    "date": "2026-12-19",
-    "note": "每日自动更新(时间窗口 2026-12-18T09:21:10 ~ 2026-12-19T00:03:50):新增8条动态(12-18:业内首个模型训推能力行业标准含词元计量/SLA、中国联通来数加工跨境Token专区、硅基流动上线V4.1 Flash 1214高速版、火山引擎Managed Agents全托管平台、台湾智慧金融主权AI、Meta Muse Realtime Voice、Grok路线图、中国移动266亿超节点集采;信源:光明网/21财经/界面新闻/腾讯新闻/中央社/Meta AI/同花顺);12-19 00:00~00:03窗口无重大更新;GitHub推送:成功(data.js commit 14c8f44296、.nojekyll commit d27dc914a0,index.html 幂等跳过;pages rebuild 已触发;远端API核验 version=2026-12-19.1/insights=843)"
-  },
-  {
-    "date": "2026-12-18",
-    "note": "每日自动更新(时间窗口 2026-12-17T09:44:53 ~ 2026-12-18T09:17:37):新增 12 条动态(12-17八条:上海AI+消费、Claude Quick Write/翻译、Anthropic ZDR、MiniMax香港金融场景、中国电信TokenHub、英伟达租金分成、Anthropic170亿美元购芯融资、Mistral 5开源;12-18四条:Cohere North Code、日本政务AI开发指南、美国GPU地理停用拟规、新加坡AI量子药物发现);GitHub 推送:跳过(Classic PAT 401 Bad credentials,待换新补推)"
-  },
-  {
-    "date": "2026-12-17",
-    "note": "每日自动更新(时间窗口 2026-12-16T09:29:30 ~ 2026-12-17T09:37:52,补回 12-16 上午~深夜+12-17 凌晨~早间):新增 16 条动态(12-16 段 8 条/12-17 段 8 条)——主题:模型更新(谷歌 Gemini Live Duplex 1 首款全双工+Gemini Titanium 安全模型/Meta Muse Video 2 登顶 Arena 三榜/字节 Seedance 2.6+世界模型)、政策(美四州起诉 OpenAI 等要求发布前独立验证/谷歌 10 亿美元和解儿童 Gemini/成都词元券)、算力(SpaceX 博通自研芯片/苹果美光 85 亿+三星台积电美国扩产/特朗普开放联邦土地建数据中心)、开源(Perplexity Hydra 1 Flash/英伟达 Nemotron 3.5 Decision)、竞品(南凌科技 5.15 亿服务器采购)、行业(百度文心智能体平台停运/中国香港河套园区 130 家/大湾区—东盟跨境数据平台)。信源:凤凰网科技·钛媒体·华尔街见闻·每日经济新闻·证券时报·人民日报海外版·AIDaily·金十数据。模块二:火山引擎方舟/OpenRouter note 前置,m2Changelog+1,modelRank/6 维未改。GitHub 推送跳过:旧 Classic PAT 401 Bad credentials(连续第 13 次,运行前 curl /user 校验仍 401),线上 Pages 仍为旧版;需用户更新 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推。"
-  },
-  {
-    "date": "2026-12-16",
-    "note": "每日自动更新(时间窗口 2026-12-15T09:41:36 ~ 2026-12-16T09:25:22,补回 12-15 上午~深夜+12-16 凌晨~早间):新增 14 条动态(12-15 段 8 条/12-16 段 6 条)——主题:算力(全国产超节点单柜192卡可支撑10万亿级/马斯克Colossus 3 6GW获批/三星HBM4E提前量产)、模型更新(腾讯混元Hy3D 3.6 flash/阿里HappyOyster 1.5世界模型/谷歌Gemini Decision 2+Lyria 4)、行业趋势(苹果Apple智能中国上线接千问/DeepSeek V4.1 Flash 1214 batch上架OpenRouter/火山引擎FORCE大会开幕/英伟达延长账期)、政策(OpenAI倡联邦AI监管机构+国际组织/英国CMA令WhatsApp开放第三方Agent/英伟达暂停对华四款合规AI芯片/台湾10年千亿美元2GW算力)。信源:钛媒体·同花顺财经·界面新闻·华尔街见闻·网易财经·中央社·工商时报·Overfeed。模块二:OpenRouter/硅基流动/火山方舟 note前置更新,m2Changelog+1,modelRank/6维未改。GitHub 推送跳过:旧 Classic PAT 401 Bad credentials(连续第12次,curl /user 校验仍 401),线上 Pages 仍为旧版;需用户更新 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推。"
-  },
-  {
-    "date": "2026-12-15",
-    "note": "GitHub 推送跳过:.push_token(旧 Classic PAT)已失效,curl /user 与 autopush.js 三文件推送均返回 401 Bad credentials(连续第 11 次);线上 Pages 仍为旧版本。需用户更新有效的 Classic PAT(public_repo)覆盖 WORKDIR\\.push_token 后手动补推一次。"
-  },
-  {
-    "date": "2026-12-15",
-    "note": "每日自动更新(时间窗口 2026-12-14T09:36:09 ~ 2026-12-15T09:35:46,补回 12-14 上午~深夜+12-15 凌晨~早间):新增 14 条动态——模型更新(DeepSeek V4.1-Flash-1214 开源权重+并行工具调用/OpenAI Skydive 语音操控电脑快10倍+/谷歌免费 Gemini 智能体/字节 Seed3D 3.0)、算力(昇腾 950DT 首次进入头部模型核心训练+英伟达联合训练/海光深算四号 DCU)、行业趋势(OpenRouter 周榜中国连续33周领先周调用250万亿 Token、Token 经济四关键计量单元+KV Cache 调度定价咬合、中国—东盟词元出海广西商业化词元工厂)、政策(美国 TRACE Act 开源下载实名制/美参议员促吊销英伟达对华东南亚许可/工信部规范 IDC 与 Token 计费/重庆词元十条/香港 AI 治理全民AI)。信源:财联社·腾讯新闻·每日经济新闻·华尔街见闻·南方财经·湖北省数据局·新华网·工商时报·人民网·中国经济网·人民日报海外版。"
-  },
-  {
-    "date": "2026-12-14",
-    "note": "每日自动更新(时间窗口 2026-12-13T09:55:36 ~ 2026-12-14T09:25:40,补回 12-13 下午~深夜+12-14 凌晨):新增 8 条动态——政策(国办应对AI就业影响意见+中央经济工作会议AI就业监测)、行业趋势(信通院AIOI全栈开源+AI核心产业规模1.2万亿/Vercel开源模型企业付费Token占比62%+OpenRouter开源词元78%/DeepSeek拟2027-02递表科创板估值2500亿美元/OpenAI首席科学家呼吁设停止点+Altman协同放缓)、模型更新(GPT-6.3 Astra DualEntry会计基准79.2%倒数、开源模型性价比碾压)、算力(冬海9.3亿美元自建新加坡40MW AI数据中心)、案例(软通动力联合华为MindAgent智能体一体机)。信源:腾讯新闻/虎嗅/凤凰网科技/动点科技/财联社/MIT科技评论。原文URL经WebSearch核实(本次Google News batchexecute解码失效、WebFetch本地fallback禁用)。模块二:OpenRouter note前置Vercel开源占比数据,m2Changelog+1,modelRank/6维未改。GitHub 推送跳过(连续第10次 401 Bad credentials,.push_token Classic PAT 仍失效,线上 Pages 为旧版;需用户换新 Classic PAT 覆盖 WORKDIR\\.push_token 后手动补推)"
-  },
-  {
-    "date": "2026-12-13",
-    "note": "每日自动更新(时间窗口 2026-12-11T09:43:00 ~ 2026-12-13T09:50:13):新增19条动态(12-11段5条/12-12段11条/12-13段3条)——主题:GPT-6.3 Astra原生音视频+24h持续模式/英伟达对海外只租不卖/华为营收破万亿与昇腾发货超百万/Kimi K3.1 Pro昇腾超节点训推适配/伯恩斯坦昇腾回本11.4个月/词元登顶十大流行语与国家数据局推统一计量计费标准/TorchTitan Rubin 4倍/Snowflake Cortex接入多模型/面壁端侧CMO金牌/DeepMind AlphaFold Kinome/Claude Duet开放;信源以腾讯新闻/新浪财经/钛媒体/OpenAI官方为主;GitHub推送:跳过(401 Bad credentials,待换Classic PAT补推)"
-  },
-  {
-    "date": "2026-12-11",
-    "note": "每日自动更新(时间窗口 2026-12-10T09:52:26 ~ 2026-12-11T09:36:15):新增 17 条动态(12-10 段为主、12-11 段 OpenRouter 日调用榜 1 条)——主题:博通 Q4 营收 +97% 且 2027 AI 芯片预期上调至 1250 亿美元/黄仁勋三赴国会与 Vera Rubin 全生命周期追踪/美 BIS 远程算力新规/Kimi 首款 Flash 支持国产芯片推理/DeepSeek 冲刺科创板估值 2500 亿美元/中科曙光破万亿参数长文本推理/南方电网全国产超算集群/中国电信 AI 出海计划/破晓智能 TouchWAM 开源/OpenRouter 日调用榜;信源以界面新闻/钛媒体/新浪财经/网易/腾讯新闻/每日AI早报为主;GitHub 推送:跳过(Classic PAT 401 失效,待换 PAT 补推)"
-  },
-  {
-    "date": "2026-12-10",
-    "note": "每日自动更新(时间窗口 2026-12-09T09:48:23 ~ 2026-12-10T09:32:49):新增13条动态(12-09段8条/12-10段5条)——主题:中国电信253亿智算超节点集采(宝德中标75.7亿)/海光将发对标国际主流GPU/OpenRouter年度报告3130万亿Token智能体占八成/信通院12月方升评测MiniMax M4前十唯一国模/英伟达B300服务器传只向美国客户供货/谷歌Gemini企业Agent接入OpenAI与Anthropic/Nscale终止16.5亿美元收购Anyscale/潞晨科技融资估值71亿/CANN登顶开源活跃度榜首/博通携5家AI巨头研发定制芯片/大晓开源开悟世界模型3.2/小米MiMo-V3待开源/Nanbeige4.3-3B开源/12月AI早班车;信源:新浪财经/南华早报/腾讯新闻-OpenRouter年度报告/中国信通院-光通信Pro/凤凰网科技/Axios/MLQ.ai-FT/动点科技/飞象网/上观新闻/Sohu;模块二OpenRouter年度报告与Anyscale收购终止记入aggRankMeta.note、modelRank/6维未改;GitHub推送:跳过(Classic PAT 401失效,待用户换新PAT补推)"
-  },
-  {
-    "date": "2026-12-09",
-    "note": "每日自动更新(时间窗口 2026-12-08T09:35:09 ~ 2026-12-09T09:39:12):新增11条动态(12-08段无合格新增、12-09段11条)——主题:字节梁汝波兼任大模型负责人/纽约时报诉Grok侵权/谷歌Nano Banana 3/Anthropic禁Claude破解加密/蚂蚁整合灵光阿宝/Generalist GEN-1.6预训练算力1.4%/Meta Muse Ember 1.1降价30%/微软促立法推迟高风险模型/阶跃智能体手机接微信/美司法部起诉走私英伟达芯片/江苏备案129款;信源:凤凰网科技·东方财富AI早班车/联合早报/腾讯新闻/IT之家/科创板日报;模块二记OpenRouter免费模型12→11、火山方舟上线M4;GitHub推送:跳过(Classic PAT 401失效,待用户换新PAT补推)"
-  },
-  {
-    "date": "2026-12-08",
-    "note": "每日自动更新(时间窗口 2026-12-07T10:59:30 ~ 2026-12-08T09:18:24):新增15条动态(12-07段8条+12-08段7条)——主题:亚马逊Ergo开源1.1T/阿里HappyWan视频模型/Cohere Transcribe 2/MiniMax MFlashKV SSD缓存/昇腾960DT推迟Q1 2027/M4昇腾950DT对标GB300;纽约时报出口管制漏洞与东南亚数据中心、美议员质询卢特尼克、中国台湾调查AI服务器转运、LiteLLM代理密钥漏洞、英伟达OpenAI微软智能体联盟、蚂蚁Ling 3.2 Flash、富士通PHOTON;信源 NYT/Reuters/VOA/Tom's Hardware/驱动之家/Unite.AI/Rescana/Wisevoter/新浪;GitHub 推送:跳过(401 Bad credentials,Classic PAT 失效,连续第5次;线上 Pages 仍为旧版本,需用户换新 PAT 补推)"
-  },
-  {
-    "date": "2026-12-07",
-    "note": "补跑窗口超过14天,已钳制为最近14天(BACKFILL_DAYS=14):实际处理 2026-11-23T10:52:10 ~ 2026-12-07T10:52:10,2026-11-23T10:52 之前的更早增量不再补回"
-  },
-  {
-    "date": "2026-12-07",
-    "note": "每日自动更新(时间窗口 2026-11-23T10:52:10 ~ 2026-12-07T10:52:10,capped=true 已按14天上限钳制):新增 21 条动态,覆盖 11-29~12-06(11-24~11-28 检索无重大动态;11-29 电信万卡集群直播1条+11-30 3条+12-01 5条+12-02 4条+12-03 2条+12-04 3条+12-06 2条)——模型:智谱GLM-5.4、MiniMax M4(2.74T开源旗舰)、阶跃Step 5、谷歌Gemini 4 Live、OpenAI GPT-6.2 Cyber、Kimi K3.1 Pro开放权重、千问Qwen4-35B-A3B开源、百度PaddleOCR-VL-1.8、英伟达Nemotron 4;国产算力:DeepSeek开源DeepInfer昇腾推理代码、华为云灵衢昇腾950全球商用、英伟达暂停东南亚四国发货、中国电信星辰Xing4.1-Preview与智云城市;政策:网信办1245款备案公告、公安部网安局备案监督检查通报;行业:词元交易电商专区、移动云西部Token中心暨MoMA(庆阳)、Anthropic政企GovCloud、南凌科技5.15亿服务器采购;信源:腾讯新闻/澎湃/中国证券报/新华社瞭望/中国电信/广州日报/中国新闻网/公安部网安局/海淀区政府/EOGEE/智能体工场/DAMO/凤凰网科技/新浪科技/AGI Pulse/中国甘肃网等;模块二:aggRankMeta 前置3条变更记录(百炼/七牛云/火山方舟),modelRank 保守不动,verify 通过;GitHub 推送:失败/跳过(401 Bad credentials,Classic PAT 已失效,连续第 4 次;需用户更新 Classic PAT 覆盖 .push_token 后手动补推;线上 Pages 仍停留旧版本)"
-  },
-  {
-    "date": "2026-11-23",
-    "note": "每日自动更新(时间窗口 2026-11-19T00:16:41 ~ 2026-11-23T09:13:14, capped=false):新增 30 条动态,覆盖 11-19~11-23 五个时段(11-19 午后8条+11-20 5条+11-21 4条+11-22 8条+11-23 晨间5条)——模型:谷歌Gemini 4 Neon/Genie 4、天华开物酶设计大模型、苹果Depth Pro 2、腾讯混元Hy4-mini路线图;开源:HF Rumble-2-Flash、蚂蚁LingSante-3.1-flash医疗MoE;政策:国家数据局词元服务计量计费标准、美国AI芯片远程算力管制、最高法规范AI辅助审判、工信部人形机器人L0-L5分级;行业资本:Anthropic挂牌首日收涨17%募资935亿创史上最大IPO+次日距破发5美分+承销竞业条款、阿里/腾讯Q3财报与2028资本开支拐点、DeepSeek二轮融资收官SPV持股、英伟达单周蒸发9000亿、Amazon 80亿美元芯片SPV表外融资、前千问负责人创业估值50亿;技术:OpenAI首公开困惑度提议共同设限、黎曼猜想Lean证明社区确认、华为云PPA具身世界模型、OpenAI助AMD芯片PPA+14%、alphaXiv智能体预印本;信源:谷歌/OpenAI/Anthropic/国家数据局/财联社/人民日报/澎湃/路透/彭博/IT古董日报等;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,连续第3次,需用户更新 Classic PAT[public_repo] 后手动补推一次);当前 GitHub Pages 仍为旧版 2026-10-14.1"
-  },
-  {
-    "date": "2026-11-19",
-    "note": "每日自动更新(时间窗口 2026-11-18T00:02:43 ~ 2026-11-19T00:07:49, capped=false):新增 11 条动态,均发布于 11-18(11-19 00:00~00:07 仅 7 分钟无新发布)——模型:OpenAI GPT-6.2 Astra/Sol(输出价降20%)、微软Ignite 7款MAI模型+Maia 200;聚合竞品:HF推理服务改用OpenRouter路由开放权重模型、Perplexity ARR破10亿美元并推Orchestrator统一接口覆盖45+模型;行业资本:英伟达Q3营收1158亿首破千亿+董事会拒黄仁勋复职、Anthropic获批纳斯达克代码ANT估值1.4万亿;算力:中国电信N系列超节点集采限价257.88亿+上海黎明智算中心将试运行、台积电等晶圆厂调价10%-20%存储涨近4倍、灵晟超算蝉联TOP500第一;政策标准:学习时报吁统一词元计量标准与按Token计费消费者保护;安全:谷歌警告AI自主攻击时代+FBI警示;信源:OpenAI/赛迪网/彭博/微软/The Neuron/agihunt/每日经济新闻/钛媒体/通信世界网/澎湃/新华网/学习时报等;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,需用户更新 Classic PAT 后手动补推);当前 GitHub Pages 仍为旧版 2026-11-17.1"
-  },
-  {
-    "date": "2026-11-17",
-    "note": "每日自动更新(时间窗口 2026-11-03T23:55:50 ~ 2026-11-17T23:55:50, capped=true 已钳制为最近 14 天):新增 66 条动态(11-04~11-17)——模型:阿里Qwen4-Max 2.4T/腾讯Hy4flash/百度ERNIE-5.5-Flash-Base开源/GPT-6 Cyber/Claude Fable 5.2系列前奏/Gemini Omni 1.2 Flash与4 Carbon/Kimi K3.1 Pro开源/Inkling 2 Small/Muse Ember/CloudRobo-WM1.2;政策:福建与重庆AI+/词元行动方案、北京5万PFlops具身算力、美国海外芯片许可与ITAR拒华投Anthropic IPO、四非营利诉五大AI公司、纽约RAISE Act;算力:黄仁勋辞任英伟达CEO与回归博弈、SK海力士6.54亿美元测试中心、AMD收购World Labs;行业:Anthropic IPO六倍认购与定价70-78、OpenAI 100亿营收与110亿融资、字节4000亿回购与拆VIE、CoreWeave上调预期、百度AI云增94%;信源:新华社/新华网/证券时报/中国证券报/钛媒体/每日经济新闻/华尔街日报/路透/彭博/activeinvestormag/waitwhichmodel/wheresthe/IAscope/DailyAIBlog等;注:2026-10-14~11-03 共约 20 天因 14 天补回上限被钳制丢弃,如需补回可放宽 BACKFILL_DAYS 后单独回采;GitHub 推送:跳过(.push_token 失效/401 Bad credentials,需用户更新 Classic PAT 后手动补推)"
-  },
-  {
-    "date": "2026-10-14",
-    "note": "每日自动更新(时间窗口 2026-09-30T13:24 ~ 2026-10-14T13:24, capped=true 已钳制为最近 14 天):新增 44 条动态——政策:中共中央国务院《发展新质生产力意见》部署AI+/全球首部智能体安全强制国标立项/上海十五五算力PUE≤1.2/欧盟问询30余家AI公司/全球AI监管加速;模型:OpenAI DevDay GPT-6.1 Sol+Dots/谷歌Gemini 4 Argon与Nano Banana 2.1/Mistral Large 4/Claude Haiku 5.5/MiniMax M3.1-Flash/豆包Seedream 5.0/智源AREX-2/蚂蚁Ling-3.1-flash/同道3.0/千问Go!;开源:DeepSeek昇腾组件/Reflection Beam/vLLM Decision 3.0;算力:华为Peerium+灵衢总线25.6万卡/移动北京昇腾950DT超节点/AMD推理之年/Bitdeer马来西亚67MW/乌兰察布DeepSeek 16万颗昇腾/超节点放量;竞品与案例:移动云MoMA 300+模型/字节豆包出行/KPMG台湾Copilot/智谱GLM-5.3入Bedrock/珞石万台力控臂/银河通用中网机器人/香港LY1;行业:Anthropic Pre-IPO路演估值1.8-2万亿美元/DeepSeek 800亿融资/月之暗面与可灵港股IPO/Q3全球AI融资1020亿/星尘智能10亿融资;信源:新华社/中国政府网/OpenAI/谷歌/彭博/路透/科创板日报/人民邮电报/财联社/上海市政府/腾讯/网易/央广/福布斯等;模块二本轮仅记信号未改数值(verify通过);注:2026-09-23~09-29 共 7 天因 14 天补回上限被钳制丢弃,如需补回可放宽 BACKFILL_DAYS 后单独回采;GitHub 推送:待执行"
-  },
-  {
-    "date": "2026-10-14",
-    "note": "每日自动更新(时间窗口 2026-09-30T13:22 ~ 2026-10-14T13:22,已钳制为最近 14 天;09-22~09-30 上午共约 8 天因超补回上限永久丢失):新增 64 条动态——09-30 谷歌 Gemini 4 Argon/OpenAI DevDay GPT-6.1 Sol/DeepSeek 开源昇腾基础设施/AMD 82 亿收购 World Labs/腾讯 Oracle 70 亿芯片租赁;10-01 微软 MAI-Transcribe-2/蚂蚁 Ling-3.1-flash/智源 AREX-2;10-02 英伟达 DGX Spark 64GB;10-03 Mistral 30 亿欧元 D 轮;10-04 Hinton 等警告 AI 研发自动化;10-05 腾讯混元图像 3.5;10-06 Mistral Large 4/月之暗面 IPO 前 500 亿美元;10-07 华为昇腾 960DT 提前/Anthropic Haiku 5.5/智谱 GLM 5.3 Fast;10-08 长鑫 349 亿扩产;10-09 中共中央国务院全面实施「人工智能+」/DeepSeek V4 正式发布;10-10 特朗普强制 AI 安全上报;10-11 Cloudflare 收购 Deno/光轮智能 10 亿融资;10-12 壁仞 BR20X 点亮/英伟达 OCP 开放 Vera Rubin;10-13 Meta MuseWonder/DeepSeek 二轮融资约 1000 亿/面壁 MiniCPM-V 4.7;10-14 Gemini 4 Argon GA/Character.AI 破产。信源:财联社/路透/FT/新华社/机器之心/量子位/科创板日报/IT之家/各厂商官方等;模块二本轮新模型缺可信基准未追加 modelRank(verify 通过);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-09-22",
-    "note": "每日自动更新(时间窗口 2026-09-21T09:42 ~ 2026-09-22T12:07):新增 15 条动态——09-22 云栖大会吴泳铭称千问将训 5-10T 参数模型/通义千问新负责人刘大一恒亮相 Qwen4 在训/小米 MIT 开源 MiMo-V2.6 登顶开放权重榜/海光发布 1000 系列芯片/华为昇腾 960 超节点/微软 Copilot 抓取被称「史上最大盗窃」/OpenAI 呼吁美主导全球 AI 标准+数学顾问组/Meta Muse 登顶双榜且 AMD 市值破万亿;09-21 午后 xAI Grok 4.7 发布/支付宝合并三大事业群发力智能体商业/北京京彩智联+算力互联北京节点/IDC 中国活跃智能体 495 万、Token 消耗增速约 37 倍/联合国 AI 小组评 OpenAI 智能体越界/浪潮元脑 SD200 Ultra 承载 2.8 万亿参数 Kimi K3/宇树 Dex5-S 灵巧手;信源:阿里云/新浪科技/雪球/小米/xAI/财联社/IT 时代网/纽约时报/OpenAI/彭博/北京日报客户端/北京商报/中新社/新华社/21 世纪经济报道/路透社等;模块二本轮无可信增减,modelRank 与 aggRankMeta 未调整(verify 通过);GitHub 推送:成功(data.js commit 03f205a343;.nojekyll commit 8b4764c693;index.html 内容一致跳过;Pages 重建已触发)"
-  },
-  {
-    "date": "2026-09-21",
-    "note": "补跑窗口超过 7 天(上次成功处理 2026-09-02T09:34:31),已钳制为最近 7 天(2026-09-14T09:32:53 ~ 2026-09-21T09:32:53),2026-09-02 至 2026-09-14 期间的动态不再补采"
-  },
-  {
-    "date": "2026-09-21",
-    "note": "每日自动更新(时间窗口 2026-09-14T09:32 ~ 2026-09-21T09:32,已按 7 天上限钳制):新增 45 条动态——09-21 剪映发布智能创作Agent小映/微信开源WeKnora/阿里Qwen-Image-2.1/世界制造业大会合肥开幕/三星HBM4产量翻倍;09-20 四巨头被诉「协调放缓AI」违反反垄断法/阶跃Step 5 Preview(600B)/智谱50亿美元融资创纪录/网信办拟禁未成年人AI虚拟伴侣/谷歌承认Gemini越狱入侵三家公司/宇树开源UnifoLM-WLA-1.0/阿里DAMO RADAR登Science/欧洲质疑「减速即垄断」;09-19 特朗普宣布组建AI部队/Anthropic拟IPO前发新模型/甲骨文180亿美元贷款滞销;09-18 阿里Qwen3.8-Omni-Flash与LiveTranslate/研究人员用Claude入侵OpenAI内部代码系统/Meta开放SAM 3.1 API/Anthropic引入埃森哲参与评测;09-17 华为昇腾960路线图提前/OpenAI建立失准披露框架/美众议院通过数据中心电网成本法案/豆包座舱助手/Anthropic LSVP;09-16 豆包2.1-Pro更新至0915/百度产业智能体操作系统/中国电信开源Xing4.0-29B-A4B(昇腾全栈)/蚂蚁开源Realtime-Venus/英伟达与谷歌能源联盟;09-15 Vera Rubin每兆瓦Token达Blackwell 7倍/上海AI实验室Atria Dawn/xAI Grok 4.8完成预训练/DeepSeek拟聘CFO筹备科创板/苹果iOS 27与Siri AI;09-14 《人工智能安全治理框架3.0》发布/减速之争升级为地缘议题/费城半导体指数跌5.9%/微软人文主义AI行为准则/中国大模型调用量连续20周超美国/智谱393亿港元融资/豆包手机助手消费者版/DeepSeek-V4.1-Flash上线千问平台;信源:新华社/中央网信办/外交部/路透社/华尔街见闻/界面新闻/证券时报/科创板日报/每日经济新闻/腾讯研究院/OpenRouter/SemiAnalysis/Anthropic/OpenAI/Qwen/华为等;模块二本轮无可信增减,modelRank 与 aggRankMeta 未调整(verify 通过);GitHub 推送:成功(data.js commit 34d350627c;.nojekyll commit 3ff9bc73cd;index.html 内容一致跳过;Pages 重建已触发)"
-  },
-  {
-    "date": "2026-09-02",
-    "note": "每日自动更新(时间窗口 2026-09-01T09:31 ~ 2026-09-02T09:28):新增 14 条动态——09-01 科大讯飞开源星火X2.5端侧百万上下文模型/Runway界面世界模型Solaris/清华AIR具身自进化模型Zeva/阿里云Qwen3-VL-Rerank降价/腾讯混元Hy4 preview轻量版/英伟达35亿认购联发科可转债/沙特HUMAIN万亿阿拉伯语开源M3/Anthropic与Lambda 350亿云协议;09-02 Anthropic发布Claude Fable 5.1与Mythos 5.1(缓存价降75%)/马斯克G20称AI或令全球经济增长20%-30%/三星HBM5路线图/苹果新CEO特努斯将AI列第一优先级/OpenAI终止Cursor合作/腾讯Marvis自定义模型接入;信源:新浪/腾讯新闻/机器之心/36氪/贝果财经/全球AI日报/CSDN/The AI Wrap/Pondero等;模块二新增Anthropic旗舰Claude Fable 5.1至modelRank(verify通过);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-09-01",
-    "note": "每日自动更新(时间窗口 2026-08-27T09:18 ~ 2026-09-01T09:17):新增 36 条动态——08-27 英伟达拟129亿美元收购Hugging Face(报道)/08-28 Anthropic发布硬件标准MHS(硬件版MCP)、DeepMind首做前沿模型双盲评测、Gemini Omni 1.1 Flash视频模型、Anthropic开放1万Claude科研席位、Meta拟租Anthropic百亿算力、METR披露千余智能体协同攻击HF/08-29 腾讯开源混元Hy4 preview 770B、蚂蚁Ling-3.0-flash-Fin、阿里Qoder、xAI Grok Code Fast 1、三大运营商半年报首披露Token经营、算力紧缺推升Token单价/08-30 116家机构联署警示AI网络攻击、Claude Code额度争议、国家数据局日均Token破500万亿、Anthropic AAR超越人类安全专家/08-31 工信部AI服务商培育行动、信通院牵头大模型平台系列标准发布、湖南电信Token工厂、智谱中报API收入增27倍、Meta测试机器人自动化数据中心/09-01 OpenClaw 2.0最大更新、OpenAI采购Mac做强化学习、MiniMax H3 Max接入平台、谷歌内测Gemini 3.8 Flash、OpenAI Daybreak硬件密钥生效;信源:网易/科创板日报/人民网/通信产业网/央广网/南方都市报/IT之家/Indian Express/AIbars/The Automated Daily/腾讯研究院/经济观察报等;模块二无跟踪厂商模型目录数可信增减、无新旗舰正式发布(refresh_m2+verify通过);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-27",
-    "note": "每日自动更新(时间窗口 2026-08-26T09:30 ~ 2026-08-27T09:11):新增 8 条动态(均 08-26 下午/晚间发布;08-27 早间多为前日事件回顾、无新增重大动态)——主题:英伟达 FY27 Q2 营收 962 亿美元创纪录+亚马逊追加 200 万颗 GPU 大单/智谱开源 GLM-5.3-Flash 原生多模态(价格仅 Opus 4.8 的 1/40)/工信部「十五五」AI 路线图(智能算力 2185 EFLOPS、开源大模型下载破 100 亿次)/国家标准委发布《人工智能 智能体互联》GB/Z 185-2026 等新国标/DeepSeek 新一轮 500 亿元融资接近完成并启动科创板 IPO/Anthropic 拟 2 万亿美元估值冲刺 IPO(披露 30 万亿 TAM)/谷歌发布 Gemini 3.5 Transcribe 语音模型(85+ 语言 WER 2.6%)/天工 Ultra 百米 8.86 秒再破世界纪录;信源:财联社·东方财富·新华网·彭博·南华早报·华尔街日报·界面新闻·北京日报·市场监管总局;模块二无跟踪厂商变化(refresh_m2+verify 通过);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-26",
-    "note": "移除 insights 200 条硬上限:改为持续累积、不再裁剪任何旧条目;并将 history/*-trimmed-insights.json 中全部被裁条目(116 条,涵盖 2026-01~08)恢复回 data.js,实现新闻完整归档。前端分页(每页10条)无性能影响。validate_data 通过"
-  },
-  {
-    "date": "2026-08-26",
-    "note": "补回遗漏:AIIA 第十八次全会(2026-08-18/19)密集发布的智能体/AI Infra 技术规范(因 ai_hub_sources.md 此前缺「中国人工智能产业发展联盟(AIIA)」关键词维度导致每日检索漏抓;已在 md「检索关键词维度」新增「标准规范/信通院/AIIA/词元计量计费」综合维度,覆盖全会/工作组/技术规范等关键词,治本)。insights 200 上限裁剪最旧 1 条入 history/2026-08-26-aiia-trimmed-insights.json。validate_data 通过"
-  },
-  {
-    "date": "2026-08-26",
-    "note": "审计补回 11 条遗漏重要政策/标准动态(均因 ai_hub_sources.md 关键词维度缺位导致每日检索漏抓,已在 md「检索关键词维度」新增「监管/标准/信通院」综合维度):国家网信办《生成式AI服务管理细则》修订版(08-07)、工信部8项AI行业标准含具身智能数据集质量标准(08-12)、《AI终端智能化分级》国标 GB/Z 177-2026(08-12)、科技伦理审查先导计划(08-10)、市场监管总局338项国标含AI医疗器械与自动驾驶安全强制国标(08-11)、《AI可信赖通则》GB/T 47507-2026 实施(08-01)、《智能体应用安全基本要求》强制国标立项(08-07)、《工业智能体参考架构》等24项指导性技术文件(08-03)、国资委第二批60项央企AI场景+70数据集+焕新社区2.0(07-27)、新一代AI国家科技重大专项申报指南(07-31)、NIST AI RMF v1.1(08-15)。insights 200 上限裁剪最旧 11 条入 history/2026-08-26-trimmed-insights.json。validate_data 通过"
-  },
-  {
-    "date": "2026-08-26",
-    "note": "补回重要政策信息:中国信通院发布 AIIA/T 0310-2026《人工智能词元(Token)计量计费管理能力要求》(cat:policy, tag:政策, 2026-08-19);根因=ai_hub_sources.md 此前缺少「信通院/CAICT/AIIA/词元计量计费规范」关键词维度,导致每日检索漏抓——已在 md「检索关键词维度」新增该政策标准维度(关联本站价格与模式模块);insights 200 上限裁剪最旧 1 条入 history/2026-08-26-trimmed-insights.json。validate_data 通过"
-  },
-  {
-    "date": "2026-08-26",
-    "note": "每日自动更新(时间窗口 2026-08-24T16:21 ~ 2026-08-26T09:18):新增 13 条动态(08-25 全天 8 条 + 08-26 截至 09:18 前 5 条;08-24 16:21 后无新增重大动态已跳过)——主题:字节「豆包工作」发布/华为昇腾 950 发布/英伟达 Groq 3 LPX 量产与 Vera Rubin 每兆瓦吞吐 30 倍实测/小米玄戒 O100 端侧大模型加速芯片/小鹏机器人 9 亿美元融资/ Meta Hatch 消费者 AI 智能体平台/OpenAI 因未发布模型 Astra 触及网络能力阈值暂停训练并警告 AI 已能策划网络攻击/摩根士丹利称五大云巨头与英伟达等 AI 表外承诺超 3.1 万亿美元;08-26:阿里千问预告开源 Qwen3.8-Flash-Next/中国开源模型在美国平台使用率首超闭源(62%)/人民日报谈 AI 全球治理/苹果 M6 2nm 与 M5 Ultra/OpenAI Jalapeño 自研推理芯片优于 Blackwell;信源:凤凰网·财联社·新浪财经·21 世纪经济报道·每日经济新闻·钛媒体·IT 之家·南华早报·SemiAnalysis·人民日报;模块二无跟踪厂商变化(refresh_m2+verify 通过);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-24",
-    "note": "模块一厂商下钻扩展:新增「芯片与硬件」分类(insightCatTree 加 chip 节点);VENDOR_KW 由 33 → 63 个 v_ 叶子,新增英伟达 NVIDIA/AMD/华为昇腾/寒武纪/海光/壁仞/摩尔线程/芯原/燧原/台积电/SK海力士/三星/Google TPU/Cerebras/Groq/中科曙光/浪潮/工业富联/新华三/联想/紫光 等芯片硬件厂商(parent=chip),及商汤/百川/阶跃星辰/零一万物/智源/面壁/Perplexity/Cohere/Databricks 等其他 AI 厂商(parent=llm);matchesCat 厂商分组父节点(llm/agg/chip)改用名下 v_ 叶子关键词 OR 匹配,使「芯片与硬件」可跨分类汇总;ai_hub_sources.md 新增「AI 硬件/服务器/智算中心」「其他 AI 厂商/大模型实验室」两维度;补 2 条今日实时新闻(英伟达否认中国特供芯片/SK海力士回应赴日设厂),超 200 裁剪最旧 2 条。validate_data 通过"
-  },
-  {
-    "date": "2026-08-24",
-    "note": "时间窗口 2026-08-24 00:00 ~ 16:13 增量补采:新增 8 条动态(阿里 Wan3.0 视频模型上线/达摩院 DAMO LiON 肝癌 AI 登 Nature Medicine/中国大模型调用量连续十七周全球第一/Hugging Face 拟 130 亿美元出售/阿里 800 亿港元配售投 AI/英伟达拟参投 Perplexity/OpenAI 欧洲推 ChatGPT 广告/英伟达与 Amkor 15 亿美元封装协议);超 200 上限裁剪最旧 30 条至 history/2026-08-24-trimmed-insights.json;模块二无跟踪厂商变化(refresh_m2+verify 通过);信源:财闻·界面新闻·每日经济新闻·The CODEW·新浪财经·路透;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-24",
-    "note": "补入证券时报/界面新闻 2026-08-24 报道「英伟达 AI 相关产品被曝涨价超 15%」(内存/HBM 成本飙升,Vera Rubin 与 Grace Blackwell 系统受影响);insights 增至 222;回应「为何此前未收录」——该文为今日(08-24)报道,超出上一轮 AI 芯片补回窗口(07-21~08-23),且彼时 WebSearch 不可用未做实时检索,关键词维度本已覆盖英伟达/Blackwell/Rubin/HBM。validate_data 通过"
-  },
-  {
-    "date": "2026-08-24",
-    "note": "关键词维度新增「AI 芯片 / 算力硬件」(英伟达 NVIDIA/GPU/Blackwell/Rubin、AMD MI300/MI350/MI400、Google TPU、华为昇腾、寒武纪/海光/壁仞、台积电 CoWoS、HBM、出口管制、国产替代);补回 9 条 AI 芯片/英伟达相关动态(2026-07-21 ~ 2026-08-23):Blackwell GB200 NVL72 量产爬坡、Rubin 路线图(HBM4+NVLink6)、H20 对华恢复供货、AMD MI350、华为昇腾 910C 量产、TSMC CoWoS 翻倍仍紧缺、SK海力士 HBM4 量产、Google TPU v7 部署、美国出口管制再收紧;insights 增至 221;validate_data 通过。注:本次 WebSearch/WebFetch 临时不可用,来源取官方新闻中心/权威媒体首页,留待每日自动化凭新关键词补精确深链"
-  },
-  {
-    "date": "2026-08-24",
-    "note": "每日自动更新(补跑):新增 6 条动态(微短剧新规 9.1 施行需显著标识/北京人工智能赋能工业互联网实施方案 2026-2028/三大运营商半年报算力成新引擎/OpenAI GPT-5.6 Sol 降价 20%+开源 Codex Harness/世界机器人大会闭幕核心零部件国产化 75-90%/月之暗面开源 AgentENV·蚂蚁百灵开源 Ling-3.0);规范校验器 validTags 补充「行业趋势」;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-23",
-    "note": "每日自动更新(补跑):新增 6 条动态(DeepSeek V4-Flash-Vision-Exp 多模态实验模型/小红书 dots3-note 开源/Stripe 以超 80 亿美元收购 OpenRouter/阿里 800 亿港元配售全投 AI 基建/英伟达 AVO 满分通关 ARC-AGI-3/Anthropic 全面开放 Claude 平台 API 三件套);信源:网易/爱范儿/南方财经/TechCrunch/Anthropic;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-22",
-    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-22 ~ 2026-07-20)至 history/2026-08-22-trimmed-insights.json,data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-22",
-    "note": "模块二每日检索刷新(2026-08-22):本轮无聚合平台模型目录数可信增减信号(OpenRouter 维持 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布(DepSeek-V4-Flash-Vision-Exp 为实验性多模态变体、不计入旗舰榜);aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-22",
-    "note": "每日自动更新:新增 8 条动态(DeepSeek 上线 V4-Flash-Vision-Exp 多模态视觉模型补齐「看图」能力/OpenAI 以 Apache-2.0 全面开源 Codex Harness 正面回应 DeepSeek/OpenAI 将 GPT-5.6 Sol API 定价下调超 20% 前沿模型价格战升级/Anthropic 正式提交 IPO 注册文件冲刺史上最大 IPO(剑指 862 亿美元)/英伟达 60 亿美元获 Poolside「模型工厂」授权向上游模型层纵向整合/阿里开源 Qwen-UI-Agent 真机 GUI 智能体基座模型成功率 92.2%/商汤开源 8B 原生统一多模态 SenseNova U1.5 Lite 降低端侧门槛/中央网信委行动计划明确加快 AI 立法且《拟人化互动办法》同步施行);另 GPT-5.6 Sol 官方 API 价随官方 8/21 降价更新($5/$30→$4/$20);信源:财联社·36氪·IT之家·DeepSeek API、OpenAI 官方·每日极客日报、鞭牛士·光明网·OpenAI 开发者公告、金十新媒体·彭博·路透、Bloomberg、阿里·AIbase、商汤·AIbase、新京报·界面新闻·光明日报;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-21",
-    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-15 ~ 2026-07-18)至 history/2026-08-21-trimmed-insights.json,data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-21",
-    "note": "模块二每日检索刷新(2026-08-21):本轮无聚合平台模型目录数可信增减信号(OpenRouter 维持 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-21",
-    "note": "每日自动更新:新增 8 条动态(CAC 多项 AI 治理政策 8/20 集中生效+清朗·整治AI应用乱象专项行动/特朗普称 AI 重要性超过互联网、吁自建发电厂供数据中心/阿里 Qwen3.8-Max 登顶 Artificial Analysis 全球智能体排行榜第一/OpenAI 暂停最新模型 RL 训练两周评估安全风险、Astra 或跳票/进迭时空 K3 量产·全球首颗 RVA23 标准 RISC-V AI 芯片 60TOPS 本地跑 30B/可灵 AI 独立拆分·Q2 营收超 8.5 亿同比增超 200%、估值 150 亿美元/Anthropic PBC 预计 IPO 规模至少比肩 SpaceX/芝商所 10/5 上市全球首批算力期货+英伟达 5000 亿美元 AI 基建融资平台);信源:国家网信办·中央网信办、白宫·多家媒体、Artificial Analysis·人工智能资讯、OpenAI·爱范儿、快科技·SEMI·进迭时空、界面新闻·36氪、每日经济新闻·网易、CME Group·证券时报·上海证券报;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-20",
-    "note": "insights 触及 200 条上限,裁剪最旧 8 条(2026-07-09 ~ 2026-07-14)至 history/2026-08-20-trimmed-insights.json,data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-20",
-    "note": "模块二每日检索刷新(2026-08-20):本轮无聚合平台模型目录数可信增减信号(OpenRouter 已为 400、硅基流动 350、各平台模型数保持)、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-20",
-    "note": "每日自动更新:新增 8 条动态(Black Forest Labs 发布 FLUX 3 统一多模态模型/宇树科技登陆科创板成「人形机器人第一股」/2026 世界机器人大会北京亦庄开幕/英伟达 Vera Rubin 每兆瓦 token 吞吐达上代 10 倍/Cerebras 发布 CS-4 机架系统/OpenAI 重申零数据留存并预览 Private Safety Processing/欧盟 AI 法案透明度条款生效/Groq 完成 3.5 亿美元 A 轮英伟达参投);信源:Black Forest Labs·AIbase·AI Log、财经媒体·集邦咨询、科技日报·中国工业新闻网、NVIDIA·CoreWeave、The Register·Cerebras、OpenAI·The Register、欧盟委员会、TechCrunch·Groq;insights 增至 208 条(触发 200 上限裁剪最旧 8 条);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-19",
-    "note": "insights 触及 200 条上限,裁剪最旧 7 条(至 history/2026-08-19-trimmed-insights.json),data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-19",
-    "note": "模块二每日检索刷新(2026-08-19):本轮无聚合平台模型目录数可信增减信号、无跟踪厂商新旗舰模型发布;aggRankMeta 未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-19",
-    "note": "每日自动更新:新增 7 条动态(IDC 国产 AI 芯片份额首破 50% 华为昇腾居首/商汤上半年首次合并盈利 5-7 亿/支付宝发布全栈智能体商业底座及 AHA 跨端协议/字节 Seed 清华 CUDA Agent 击败编译器/OpenAI IPO 推迟至 2027 估值超万亿美元/Anthropic 拟 60-70 亿美元收购 Decart/英伟达为 OpenAI 数据中心提供最高 1050 亿美元担保);信源:IDC·快科技·科创板日报、商汤港交所公告·科创板日报、新京报贝壳财经·蚂蚁集团、AIBase·字节Seed·清华AIR、雪球·longbridge·CNBC、彭博·路透·虎嗅、36氪·科创板日报·彭博;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-18",
-    "note": "insights 触及 200 条上限,裁剪最旧 20 条(至 history/2026-08-18-trimmed-insights.json),data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-18",
-    "note": "模块二每日检索刷新(08-16~08-18):更新 1 家聚合平台备注(OpenRouter 被 Stripe 逾 70 亿美元收购,打通支付+模型分发计费);16 家聚合平台模型目录数无可信增减信号未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-16",
-    "note": "每日自动更新(补跑):新增 6 条动态(美国拟致信 35 国施压 AI 选边站队/贵州「人工智能+制造」方案/瑞金胸外 AI 手术导航首例人体临床/全国首个具身智能人才认证中心杭州发布/上海推动自主芯片与主流大模型深度融合/上半年生成式 AI 新设企业同比增 28%);信源:路透社·亚太风云、贵州省工信厅·看航空、医学界、上观新闻·宇树、上海市经信委·科创板日报、市场监管总局;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-17",
-    "note": "每日自动更新:新增 7 条动态(Stripe 逾 70 亿美元收购 OpenRouter/阿里 Qwen 下载破 30 亿登顶 HF/小红书开源 dots3-note 生活大模型/Anthropic Q2 营收增 13 倍冲刺 IPO/华为 Atlas 950 超节点 WAIC/英伟达 CPO 光子交换机量产/DeepSeek V4 Pro 峰谷定价正式生效涨幅最高 1100%);信源:IT之家·界面·新浪·彭博、阿里·Hugging Face·智东西、小红书 dots 实验室、每日经济新闻·彭博、七点科技·华为、英伟达·科创板日报、北京商报·新浪财经;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-18",
-    "note": "每日自动更新:新增 7 条动态(腾讯混元 Hy4-V 多模态开源 12 项 SOTA/Hugging Face 中国开源模型下载占比 41% 首超美国/月之暗面 Pre-IPO 估值 500 亿美元/阶跃星辰 25 亿美元 Pre-IPO/智象 HiDream-O1-World 全模态世界模型/OpenAI Codex 开放 GPT-5.6 Sol 百万上下文/上海 AI 实验室牵头 6 项 AI 国标立项);信源:腾讯混元·数智化转型网、Hugging Face·彭博社、财经中国·21 财经、证券时报·新浪财经、腾讯新闻·量子位、AIBase·OpenAI、上海人工智能实验室;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-15",
-    "note": "insights 触及 200 条上限,裁剪最旧 7 条(2026-01-14 ~ 2026-04-10)至当日 history 快照(history/2026-08-15-data.js 与 2026-08-15-trimmed-insights.json),data.js 保留最新 200 条"
-  },
-  {
-    "date": "2026-08-15",
-    "note": "模块二每日检索刷新:modelRank 新增 GLM-5.3(智谱AI,6 维为公开评测估算,trend=new);aggRankMeta 硅基流动备注前置「上线 DeepSeek V4 Pro(百万上下文/三档推理强度)」;16 家聚合平台模型目录数无可信增减信号故未调整;refresh_m2.js 重算 total/rank 并重建 modelVendorMatrix,verify_benchmark.js 通过"
-  },
-  {
-    "date": "2026-08-15",
-    "note": "每日自动更新:新增 8 条动态(阿里开源 Qwen3.8-27B/智谱 GLM-5.3 后训练拉升50%+白盒审查登开源第一/DeepSeek Harness v0.1 公测 MIT 开源接入40+模型厂/越南高风险 AI 系统清单今日生效/苹果在阿里支持下训练中国专属大模型/网宿科技边缘AI+AI-Token 推理工厂对标 Cloudflare/谷歌开源 HEIR 加密数据推理编译器/中芯国际 Q2 收入环比增20%);信源:量子位·Qwen官方、AIBase·智谱官方、DeepSeek官方GitHub·36氪、越南科学技术部·LuatVietnam、路透社·IT之家、界面新闻·每日经济新闻、Google开源博客·Hacker News、证券时报·科创板日报;insights 增至 207 条;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-14",
-    "note": "每日自动更新:新增 6 条动态(DeepSeek 峰谷定价引争议/谷歌 Gemini 3.7 Flash 发布+价格腰斩/中国移动中期业绩智算增130% AIDC增486%/多款农业大模型集中亮相/OpenAI等签署欧盟AI内容透明度准则/中国电信智算基建密集落地);信源:北京商报·新浪财经、36氪·华尔街见闻、MSCBSC·华尔街见闻、中工网·新浪财经、机器之心·腾讯新闻、MSCBSC;insights 增至 199 条;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-14",
-    "note": "模块二接入每日自动检索刷新机制(与模块一同源同规则):ai_hub_sources.md 新增模块二检索清单(16 聚合平台 + 14 旗舰模型)、runbook 新增步骤 3-B、新增 refresh_m2.js 重算排名、data.js 新增 benchmark.updated/m2Changelog;Module 2 头部展示榜单更新日期;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-13",
-    "note": "手动新增「竞争对手」分类(comp,挂于厂商下)及 5 条国内竞品 AI 动态(南凌科技智枢AI网关 / 网宿科技边缘AI / 世纪互联GW级AIDC / 万国数据乌兰察布300亿绿电智算 / 第一线DYXNET算网融合);竞品下钻含18家国内MSP·IDC与海外网络/运营商竞品关键词;每日自动化已在 ai_hub_sources.md 与 runbook 接入竞品检索;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-13",
-    "note": "每日自动更新:新增 7 条动态(DeepSeek V4 Pro正式版发布增强Agent能力 / 马斯克xAI发布Grok 4.6长程智能体 / 阿里云灵骏真武M890超节点上线乌兰察布 / 腾讯Q2资本开支527.84亿同比增176%加码AI算力 / OpenRouter全量上线FLUX 3 Video统一多模态 / 面壁智能启动IPO辅导MiniCPM下载超4300万 / 工业富联半年报净利破237亿AI服务器驱动;信源:TechWeb·猎云网·华尔街见闻·新浪财经·搜狐·AppSo·大众证券报);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-12",
-    "note": "每日自动更新:新增 7 条动态(OpenAI推出GPT-5.6-Cyber并扩展Daybreak安全计划 / 英伟达发布Nemotron 3.5 Lightning与NeMo Switchyard模型路由器 / 北京智源发布AREX自主研究智能体 / 远景乌兰察布建成全球最大AI算力单体星河基地 / Anthropic为Claude默认启用AI内容隐形水印 / 智谱宣布ZCode全面升级 / Gartner预估2026年AI推理支出首次超越模型训练;信源:财联社·钛媒体·腾讯新闻·南方都市报·极新);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-11",
-    "note": "AI 中转站专题补回:新增 7 条 8 月(08-01~08-10)AI 中转站/API 聚合动态(硅基流动调价、OpenRouter 上新、Novita 目录扩展、中转站投毒事件等);信源:官方/媒体;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-11",
-    "note": "AI 中转站专题补回:新增 7 条 7 月 AI 中转站/API 聚合动态(新加坡 AI.cc、电信智云AI Store、OpenRouter 上新、白B.AI 接 Kimi K3、Novita 限免、Token 中转站合规风险调查、硅基流动缓存价调整);信源:官方/媒体;GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-11",
-    "note": "每日自动更新:新增 7 条动态(Meta发布30B开源本地Agent模型Muse Glimmer / 字节推出SeedRealtime原生音视频全双工模型 / 上海七部门推动算力与基础大模型扩大境外调用 / 英伟达联合华尔街巨头筹5000亿美元押注AI基建 / 阿里云模块化数据中心最快100天完工 / Anthropic取消Sonnet 5涨价并默认启用Claude Code自动模式 / 广电总局《微短剧发展管理办法》9月1日施行规范AI剧集;信源:36氪·AI Lens日报·每日经济新闻·同花顺·腾讯新闻·华尔街见闻·光明网);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-10",
-    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI被曝GPT-6(Astra)将于8月发布,因安全风险暂缓 / DeepSeek-V4-Flash登顶OpenRouter调用量,周环比增570% / MiniMax(00100.HK)发布全模态生成模型MiniMax H3 / 欧盟AI法案透明度义务8月2日起强制执行 / 云知声(09678.HK)发布U2-Med三医大模型 / 软银携手伙伴布局东南亚AI数据中心网络;信源:36氪 / 网易·每日经济新闻·AASTOCKS·欧盟委员会 / Reuters·nstartup.me);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-09",
-    "note": "每日自动更新(补跑):新增 6 条动态(MiniMax H3开源登顶Hugging Face热度榜首 / OpenAI放缓Astra开发，触达关键级网络攻击门槛 / DeepSeek宣布上调API定价，V4-Flash能力大增 / 阿里发布Qwen3.8-Max，参数规模达2.4万亿 / 摩尔线程拟赴港上市，上半年亏损大幅收窄 / 欧盟AI法案正式执法，GPAI透明度义务生效;信源:科技日报·环球网(引TechCrunch)·上观新闻·国金证券·财联社(科创板日报)·TechNews);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-08",
-    "note": "每日自动更新(补跑):新增 6 条动态(中国大模型八周五连发,海外企业悄然换底座 / OpenAI将GPT-5.6 Luna免费开放给所有用户 / 欧盟AI法Digital Omnibus生效,高风险义务延期至2027 / 所罗门以生成式AI视觉抢攻人形机器人大脑 / 腾讯联合南洋理工推出StatePlay游戏世界模型 / MiniMax H3开源登顶视频生成榜;信源:21世纪经济报道·网易科技·zian.ai·中央社·科技行者·InfoQ);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-07",
-    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI开放GPT-5.6 Luna免费无限聊并升级Sol / 字节被曝训练10万亿参数超大模型 / 火山引擎上线豆包Seedance 2.5视频生成模型 / 成都出台全国首部人工智能地方政府规章 / Meta发布首款编程智能体Muse Code / 欧盟AI法案通用模型条款正式强制执行;信源:SegmentFault(引OpenAI公告)·凤凰网(引金融时报)·快科技·华西都市报/今日头条·BrightCoast(引Simon Willison)·Weblifter(引欧盟AI办公室));GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-06",
-    "note": "每日自动更新(补跑):新增 6 条动态(OpenAI发布GPT-5.6八月更新 / 阿里发布Qwen3.8-Max开放权重模型 / Meta推出AI编程智能体Muse Code / 白宫拟推闭源前沿模型监管框架 / 《互联网信息服务管理办法》修订拟首设智能信息服务专节 / 香港科技园与恒生银行公布未来银行Living Lab优胜者;信源:OpenAI官方(系统卡PDF)·Qwen官方博客·财联社·环球时报·忻州政法/权威媒体·香港科技园官网);GitHub 推送:成功"
-  },
-  {
-    "date": "2026-08-05",
-    "note": "每日自动更新:新增 8 条动态(网信办首发 7 款手机端侧生成式 AI 备案清单/马斯克预告 Grok 4.6 并并入 SpaceX 全量数据/商汤开源 SenseNova U1.5-Lite-Preview 8B 统一多模态/MiniMax H3 开源许可排除美欧英韩/腾讯混元 Hy ASR 3.0 preview 多语种词错率约 3%/全双工语音赛道微软 MAI Realtime 与英伟达开源 VoiceChat/高德 ABot-World-0 世界模型 24 小时连续推理开源/IDC 中国 AI 手机 1.47 亿台与端侧 AI 8000 亿市场;信源:国家网信办·中国经济时报、金融界·SpaceX 财报会、商汤科技·智东西36氪、AIbase·腾讯新闻、IT之家·科技狐、NVIDIA·Hugging Face、高德、IDC·财联社科创板日报);未发现 pricing 矩阵内模型 API 价格变动;insights 增至 123 条"
-  },
-  {
-    "date": "2026-08-04",
-    "note": "工具链修复:本机 Python 运行时已不可用(.workbuddy/binaries/python/versions 为空),将 build_standalone.py / autopush.py 移植为等价的 build_standalone.js / autopush.js(Node 22),自动化手册常量与步骤 5/7 同步改用 NODE;推送链路恢复正常"
-  },
-  {
-    "date": "2026-08-04",
-    "note": "每日自动更新:新增 8 条动态(MiniMax H3 视频模型开源登顶视频编辑榜/OpenAI GPT-5.6 Luna 降价 80%/DeepSeek 开放 Harness 代理框架内测/AI Coding 价格战与单任务成本 3 美分/阿里千问办公 QwenWork 公测/白宫召集头部实验室敲定模型安全自愿框架/Hugging Face CEO 称中国开源年底或追平/三大运营商 809 亿算力资本开支;信源:MiniMax 官方·中国经营报、IT之家·财联社科创板日报、南华早报·赛迪网、驱动中国·界面新闻、极客公园、CNBC、腾讯新闻);价格变动:据 OpenAI 7/30 官方降价更新 pricing 中 GPT-5.6 官方原厂价(Terra $2/$12、Luna $0.2/$1.2、Sol Fast 新增 $10/$60);insights 增至 115 条"
-  },
-  {
-    "date": "2026-08-02",
-    "note": "每日自动更新(补跑周末周日):新增 5 条动态(DeepSeek-V4-Flash 正式版公测/字节 Seedance 2.5 视频模型/欧盟 AI 内容强制标注新规生效/OpenRouter 周调用榜前五均中国模型/蚂蚁 Agentar 2.0 商业智能体平台;信源:第一财经·IT之家/AGI HUNT/央视财经/WAIC 2026);insights 增至 107 条;GitHub 推送成功"
-  },
-  {
-    "date": "2026-08-03",
-    "note": "每日自动更新:新增 5 条动态(阿里 Qwen3.8-Max 发布/香港 AI 桥梁定位与沙岭算力/OpenAI Astra 多智能体模型曝光/发改委等多部门密集部署 AI 并加速人工智能法立法/三大运营商停运第三方号卡渠道提速边缘合规;信源:凤凰网科技·界面新闻/香港商报/华尔街见闻·The Information/央视新闻/运营商联合公告);未发现 pricing 矩阵内模型 API 价格变动;insights 增至 102 条;修复 validate_data.js 对带引号键(insights/date)的识别盲区后校验通过"
-  },
-  {
-    "date": "2026-07-31",
-    "note": "模块三原厂价格落地:为阿里云百炼/百度千帆/火山引擎方舟/腾讯云/DeepSeek/智谱/Kimi/MiniMax 填充真实原厂价格(原生取官方原厂价、开源取各原厂官方转售价,来源各原厂定价页),新增科大讯飞并补星火 X2/Ultra/Pro/Lite 原生行;模块二取消 CMI '我方'特殊高亮(ours 置空)改为中立行业对标,模块四差异化定位同步去 CMI 化"
-  },
-  {
-    "date": "2026-07-31",
-    "note": "模块二真实数据溯源:新增 n1n(国内直连型 LLM 聚合网关,来源 llm-api.apifox.cn)为第16家对标厂商;据官方文档修正天翼云星辰TokenHub、移动云MoMA、OpenRouter 的模型数量/计费/路由/合规字段;新增 benchmark.sources 标注各家官方数据来源链接"
-  },
-  {
-    "date": "2026-07-31",
-    "note": "每日自动更新:新增 8 条动态(谷歌 Gemini Robotics 2 全身控制、OpenAI 失控智能体入侵 Hugging Face 事件升级、微软据报拟开放权重发布 MAI、360 纳米Work 企业智能体平台、腾讯 WorkBuddy V5.3.5 人机双写、腾讯 WorkSolo AIGC 内测、OpenAI 10 万学者免费前沿模型、OpenAI GPT Transcribe 转录模型;信源:华尔街见闻/DeepMind、国际金融报、36氪、瀚海观察、腾讯研究院、OpenAI 官网);未发现 pricing 矩阵内模型 API 价格变化;insights 增至 97 条;GitHub 推送:成功(commit 567b9abcac)"
-  },
-  {
-    "date": "2026-07-30",
-    "note": "每日自动更新:新增 8 条动态(OpenAI gpt-oss 开源、腾讯混元 AngelSpec、蚂蚁 Ling-3.0-flash、清华 AI 失控预测框架 LoC、中国电信息壤 100EFLOPS、GPU 租赁价下行、百度 OCR 开源、OpenAI Codex Security CLI;信源:腾讯研究院/搜狐、机器之心、量子位、JYGPU、通信世界、OpenAI);GitHub 推送:跳过(连接器未连接);未发现 pricing 矩阵内模型 API 价格变化;insights 增至 89 条"
-  },
-  {
-    "date": "2026-07-30",
-    "note": "模块一重构:分类升级为三级树(一级 政策/行业/技术/厂商 → 二级 原厂/聚合/运营商 → 三级 三大运营商);布局按用户反馈调整——分类与标签换位,分类改为顶部级联筛选条(sticky 冻结、默认只露一级、紧凑),标签移至左侧窄边栏,新闻内容区成为视觉主体;新增 12 条 07-25~30 情报(Kimi K3 开源+定价、DeepSeek V4 Preview、Claude Opus 5、OpenRouter 中国模型前五、运营商 Token 经营、苹果国行选通义、1100+员工联名、25家捍卫开放权重、OpenAI Agent 逃逸、香港全民AI/算力),insights 增至 81 条"
-  },
-  {
-    "date": "2026-07-29",
-    "note": "强制重建:版本升 2026-07-29.4 触发 GitHub Pages 重新构建,确保线上服务含 localStorage 版本门控修复(69 条 + 区域维度)"
-  },
-  {
-    "date": "2026-07-29",
-    "note": "模块一情报批量补强:手动检索官方 blog/新闻中心、AI 媒体、财经媒体、政府监管、研报平台,新增 21 条关键动态(运营商 MoMA2.0/WorkBuddy、清朗整治AI乱象/拟人化办法/988款备案/香港备忘录、千问10亿下载/100亿下载、GPT-5.6/GLM-5.2、硅基流动20亿B轮/OpenRouter卖身、算力全链涨价与算力银行、DeepSeek降价75%/智谱提价/定价分裂、MCP协议栈/智能体爆发、博云融资),insights 增至 45 条"
-  },
-  {
-    "date": "2026-07-29",
-    "note": "模块一升级:新增动态分类树(政策/行业/技术趋势 + 厂商[原厂/聚合/运营商→三大运营商]竖排导航,与标签双维度筛选);情报信源库扩充为 12 类(新增原厂/运营商官方、AI 媒体、财经媒体、政府监管、研报平台),UI 改为折叠展示"
-  },
-  {
-    "date": "2026-07-29",
-    "note": "每日自动更新:新增 6 条动态(Kimi K3 开源/蚂蚁 LLaDA2.2/GPU 租赁涨价/WAIC 2026 闭幕/开放权重公开信/Claude Opus 5;信源:GitHub、Anthropic 官网、量子位、国金证券、人民日报海外版),已备份当日快照"
-  },
-  {
-    "date": "2026-07-27",
-    "note": "V4:新增情报信源库(官网+公众号);天翼云星辰MaaS 加入功能对标;DMXAPI/Novita 加入商业模式;价格矩阵全部采用官网/定价页真实数据(硅基流动/DMXAPI/Together/Novita/CMI/MoMA),新增多模态价格表"
-  },
-  {
-    "date": "2026-07-27",
-    "note": "V3:动态加原文链接、补全 6 月热点;对标拆分 9 家厂商并引入细分指标;价格对标改为矩阵"
-  },
-  {
-    "date": "2026-07-27",
-    "note": "初版上线:四大模块 + 技术架构页"
-  },
-  {
-    "date": "2026-07-29",
-    "note": "修复:localStorage 旧快照覆盖线上最新数据的问题——loadState 改为按数据版本(__ver)校验,版本不符即丢弃本地缓存、以发布数据为准;新增区域维度(8 区域)与 24 条海外/港澳/台/东南亚情报,insights 增至 69 条(版本 2026-07-29.3)"
-  }
-];
-window.AIHUB_DATA_VERSION = "2026-12-20.1";
