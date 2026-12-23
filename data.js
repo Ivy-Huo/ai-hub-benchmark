@@ -2,7 +2,7 @@ window.AIHUB_DATA_VERSION = "2026-12-23.1";
 window.AIHUB_HISTORY = [
   {
     "date": "2026-12-23",
-    "note": "每日自动更新(时间窗口 2026-12-22T09:35:49 ~ 2026-12-23T09:34:49,2段,capped=false):新增 16 条动态(12-22×8、12-23×8)。主题:模型(Kimi K3.2 Flash输入2元/输出8元适配昇腾950DT、OpenAI金融版ChatGPT由GPT-6.3 Astra驱动成本降70%、腾讯混元Hy World 3 8K世界模型);标准/政策(信通院2027深度观察十大趋势+智能算力2592EFLOPS);运营商词元(中电信AI二轮增资国调基金二期领投+TeleAgent日耗3万亿Token、联通元景Uni-Infer首Token时延降65%成本降40%、雅安词元工厂冲刺月产10万亿+词元出海、浙江黄龙岛Token自由岛);芯片算力(美收紧管制下国产芯片冲刺2027年10万亿参数训练);科研与开源(Mistral Discovery联合CERN/ASML、Meta Muse Network代理互联、Cognition Devin上iOS、MiniMax联合四家国产EDA完成百万门级芯片设计、TurboRUA 4B开源机器人智能体、Earendil开源Pi Roam获2500万美元);趋势(Anthropic预计2027年夏RSI+14天等待机制)。信源:OpenAI/Mistral/Meta/TechCrunch/财联社/每经/人民邮电报/新华社/界面/腾讯研究院/机器之心/C114/四川新闻网等;GitHub 推送:执行中"
+    "note": "每日自动更新(时间窗口 2026-12-22T09:35:49 ~ 2026-12-23T09:34:49,2段,capped=false):新增 16 条动态(12-22×8、12-23×8)。主题:模型(Kimi K3.2 Flash输入2元/输出8元适配昇腾950DT、OpenAI金融版ChatGPT由GPT-6.3 Astra驱动成本降70%、腾讯混元Hy World 3 8K世界模型);标准/政策(信通院2027深度观察十大趋势+智能算力2592EFLOPS);运营商词元(中电信AI二轮增资国调基金二期领投+TeleAgent日耗3万亿Token、联通元景Uni-Infer首Token时延降65%成本降40%、雅安词元工厂冲刺月产10万亿+词元出海、浙江黄龙岛Token自由岛);芯片算力(美收紧管制下国产芯片冲刺2027年10万亿参数训练);科研与开源(Mistral Discovery联合CERN/ASML、Meta Muse Network代理互联、Cognition Devin上iOS、MiniMax联合四家国产EDA完成百万门级芯片设计、TurboRUA 4B开源机器人智能体、Earendil开源Pi Roam获2500万美元);趋势(Anthropic预计2027年夏RSI+14天等待机制)。信源:OpenAI/Mistral/Meta/TechCrunch/财联社/每经/人民邮电报/新华社/界面/腾讯研究院/机器之心/C114/四川新闻网等;GitHub 推送:成功(data.js commit ade73a8088、.nojekyll 1155b729fe、index.html 幂等跳过,Pages rebuild 已触发)"
   },
   {
     "date": "2026-12-22",
