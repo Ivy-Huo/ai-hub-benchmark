@@ -2,7 +2,7 @@ window.AIHUB_DATA_VERSION = "2026-12-24.1";
 window.AIHUB_HISTORY = [
   {
     "date": "2026-12-24",
-    "note": "每日自动更新(时间窗口 2026-12-23T09:40:33 ~ 2026-12-24T09:38:13,2段,capped=false):新增 17 条动态(12-23×8、12-24×9)。主题:模型与开源(智谱开源754B GLM-5.4、面壁MiniCPM-o 5.5、蚂蚁Agent-Venus开源、Gemini Helium网络安全版)、聚合与标准(硅基流动首家通过信通院词元ZDR评测、OpenRouter Verified ZDR季度稽核1436端点)、政策(奥特曼提议联邦AI监管机构与能力上限、特朗普暗示否决S.6088)、算力芯片(英伟达700亿美元AI央行、国产芯片7家上市、三星/SK海力士7年长协)、安全与案例(METR评估Anthropic智能体、Cloudflare AI攻击求助暴增3000%、腾讯QClaw停运、古茗接入千问办公、特斯拉Cybercab私人交付、中国台湾InsurLLM同业共训);信源:IT之家/iThome/每经/新浪财经/华尔街见闻/凤凰网科技/The Verge/TechCrunch/AI头条新闻。模块二保守刷新OpenRouter与硅基流动note;GitHub 推送:进行中"
+    "note": "每日自动更新(时间窗口 2026-12-23T09:40:33 ~ 2026-12-24T09:38:13,2段,capped=false):新增 17 条动态(12-23×8、12-24×9)。主题:模型与开源(智谱开源754B GLM-5.4、面壁MiniCPM-o 5.5、蚂蚁Agent-Venus开源、Gemini Helium网络安全版)、聚合与标准(硅基流动首家通过信通院词元ZDR评测、OpenRouter Verified ZDR季度稽核1436端点)、政策(奥特曼提议联邦AI监管机构与能力上限、特朗普暗示否决S.6088)、算力芯片(英伟达700亿美元AI央行、国产芯片7家上市、三星/SK海力士7年长协)、安全与案例(METR评估Anthropic智能体、Cloudflare AI攻击求助暴增3000%、腾讯QClaw停运、古茗接入千问办公、特斯拉Cybercab私人交付、中国台湾InsurLLM同业共训);信源:IT之家/iThome/每经/新浪财经/华尔街见闻/凤凰网科技/The Verge/TechCrunch/AI头条新闻。模块二保守刷新OpenRouter与硅基流动note;GitHub 推送:成功(data.js commit 1fe21d4cad、.nojekyll 72c491e72e、index.html 幂等跳过、Pages 重建触发)"
   },
   {
     "date": "2026-12-23",
