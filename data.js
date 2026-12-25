@@ -1,6 +1,10 @@
 window.AIHUB_DATA_VERSION = "2026-12-25.1";
 window.AIHUB_HISTORY = [
   {
+    "date": "2026-12-25",
+    "note": "每日自动更新(时间窗口 2026-12-24T09:42:20 ~ 2026-12-25T22:05:26,2段,capped=false):新增 16 条动态(12-24×8、12-25×8)。主题:模型与开源(腾讯混元开源Hy4.1 flash含INT4、智源开源BrainToken与Brainμ-MCP、OpenAI声音生成)、聚合与词元经济(中国移动四川Token枢纽中心发布以MoMA为底座接入300+模型日均万亿Token、经济日报词元日均消耗约500万亿)、政策(商务部中美吉隆坡安排延期至2027-07-10、特朗普改口签署S.6088中方反制、欧盟荷兰反对、Meta荷兰智能眼镜禁令、日本8577亿日元物理AI预算)、算力与芯片(SK海力士100亿美元AI基金、沐曦Day 0适配Hy4.1 flash/GLM-5.4)、评测与安全(arXiv 20个Agent基准约5万次rollout审计、DeepRSI v1.1奖励黑客、JFrog发现HF仿冒Qwen4投毒、Anthropic市值站稳2万亿美元)。信源:腾讯混元/商务部/经济日报/证券时报/新华网四川/科技日报/华尔街见闻/凤凰网科技/赛迪网/i10X/arXiv/stcn/AI热报。模块二:OpenRouter/移动云MoMA/火山方舟note前置,16家目录数与6维未改。GitHub 推送:成功(data.js cc29f27a41、.nojekyll 6d9cbb8125,index.html幂等跳过,Pages重建触发)"
+  },
+  {
     "date": "2026-12-24",
     "note": "每日自动更新(时间窗口 2026-12-23T09:40:33 ~ 2026-12-24T09:38:13,2段,capped=false):新增 17 条动态(12-23×8、12-24×9)。主题:模型与开源(智谱开源754B GLM-5.4、面壁MiniCPM-o 5.5、蚂蚁Agent-Venus开源、Gemini Helium网络安全版)、聚合与标准(硅基流动首家通过信通院词元ZDR评测、OpenRouter Verified ZDR季度稽核1436端点)、政策(奥特曼提议联邦AI监管机构与能力上限、特朗普暗示否决S.6088)、算力芯片(英伟达700亿美元AI央行、国产芯片7家上市、三星/SK海力士7年长协)、安全与案例(METR评估Anthropic智能体、Cloudflare AI攻击求助暴增3000%、腾讯QClaw停运、古茗接入千问办公、特斯拉Cybercab私人交付、中国台湾InsurLLM同业共训);信源:IT之家/iThome/每经/新浪财经/华尔街见闻/凤凰网科技/The Verge/TechCrunch/AI头条新闻。模块二保守刷新OpenRouter与硅基流动note;GitHub 推送:成功(data.js commit 1fe21d4cad、.nojekyll 72c491e72e、index.html 幂等跳过、Pages 重建触发)"
   },
