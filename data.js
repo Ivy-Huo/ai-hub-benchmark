@@ -1,5 +1,9 @@
-window.AIHUB_DATA_VERSION = "2026-12-25.1";
+window.AIHUB_DATA_VERSION = "2026-12-26.1";
 window.AIHUB_HISTORY = [
+  {
+    "date": "2026-12-26",
+    "note": "每日自动更新(时间窗口 2026-12-25T22:30:03 ~ 2026-12-26T00:00:37,2段,capped=false):新增 7 条动态(均属 12-25 22:30~24:00 段,12-26 00:00~00:00 极短段无新增)。主题:开源与协议(原点星辉开源StartLux-Prism并引入MITNC协议排除Anthropic授权)、政策与词元经济(苏州词元券最高补贴30%上限500万元、国家数据局2027全国数据工作会议部署数据要素赋能AI、成都「人工智能+」专项行动)、AI硬件与算力(全球每两副AI眼镜一副产自东莞、日本印西市居民起诉AI数据中心)、竞品/模型厂商(Perplexity赠约1000美元编程智能体额度)。信源:新浪财经7x24/央视财经/东方财富/IT之家。模块二:窗口内16家聚合平台无可靠目录数或能力变更,6维未改。GitHub 推送:待推送。"
+  },
   {
     "date": "2026-12-25",
     "note": "每日自动更新(时间窗口 2026-12-24T09:42:20 ~ 2026-12-25T22:05:26,2段,capped=false):新增 16 条动态(12-24×8、12-25×8)。主题:模型与开源(腾讯混元开源Hy4.1 flash含INT4、智源开源BrainToken与Brainμ-MCP、OpenAI声音生成)、聚合与词元经济(中国移动四川Token枢纽中心发布以MoMA为底座接入300+模型日均万亿Token、经济日报词元日均消耗约500万亿)、政策(商务部中美吉隆坡安排延期至2027-07-10、特朗普改口签署S.6088中方反制、欧盟荷兰反对、Meta荷兰智能眼镜禁令、日本8577亿日元物理AI预算)、算力与芯片(SK海力士100亿美元AI基金、沐曦Day 0适配Hy4.1 flash/GLM-5.4)、评测与安全(arXiv 20个Agent基准约5万次rollout审计、DeepRSI v1.1奖励黑客、JFrog发现HF仿冒Qwen4投毒、Anthropic市值站稳2万亿美元)。信源:腾讯混元/商务部/经济日报/证券时报/新华网四川/科技日报/华尔街见闻/凤凰网科技/赛迪网/i10X/arXiv/stcn/AI热报。模块二:OpenRouter/移动云MoMA/火山方舟note前置,16家目录数与6维未改。GitHub 推送:成功(data.js cc29f27a41、.nojekyll 6d9cbb8125,index.html幂等跳过,Pages重建触发) 补充采集:新增9条(12-25×5、12-24×4),重点补齐人工智能法草案上会、网安标委4项内容标识指南征求意见、IDC中国AI云609.7亿、黄仁勋前沿模型公司战略、前沿模型论坛八巨头事故上报、国家算力互联互通科研节点、GLM-5.4 MaaS审查门槛降至10亿美元、LightManip-0与潞晨昇腾世界模型全链路;信源:中国人大网/TC260/IDC/IT之家/财联社/新华网四川/腾讯新闻/量子位/华为计算。 最终推送:补充9条已合并推送,合计新增25条(917→942),data.js commit 81754c7261、.nojekyll 77ecc463c9,index.html幂等跳过,Pages重建触发。"
@@ -375,6 +379,76 @@ window.AIHUB_HISTORY = [
 ];
 window.AIHUB_DATA = {
   "insights": [
+    {
+      "date": "2026-12-25",
+      "tag": "开源动态",
+      "cat": "tech",
+      "region": "cn",
+      "title": "原点星辉开源决策模型推理引擎StartLux-Prism新版,引入MITNC协议排除Anthropic授权",
+      "summary": "国内首个官方表态反对Anthropic限制做法的AI公司:在MIT许可外附加NO CLAUDE条款,禁止Claude及爬虫使用,衍生作品须保留。",
+      "source": "新浪财经7x24",
+      "url": "https://wap.cj.sina.cn/pc/7x24/5302893"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "苏州词元券按实际支付费用最高补贴30%,单主体上限500万元",
+      "summary": "央视财经报道苏州以词元券等政策撬动AI应用,近一年办62场供需对接会、15个案例入选工信部典型案例,前11月进出口4.01万亿元。",
+      "source": "新浪财经7x24/央视财经",
+      "url": "https://wap.cj.sina.cn/pc/7x24/5302892"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "cn",
+      "title": "全球每两副AI眼镜有一副产自东莞,显示类产品价格下探至2000元以内",
+      "summary": "央视财经称年底出货旺季工厂满产、企业销量增超四成,欧洲南美东南亚增速最快;前11月东莞眼镜及零配件出口96.2亿元。",
+      "source": "东方财富/央视财经",
+      "url": "https://finance.eastmoney.com/a/202612253964686045.html"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "global",
+      "title": "日本印西市居民起诉AI数据中心扩建,称距公寓楼仅11米",
+      "summary": "AI算力基建密集扩张引发噪声与日照等邻避争议,日本地方居民通过诉讼抵制数据中心项目,凸显算力落地的社区合规风险。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/762.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "行业趋势",
+      "cat": "llm",
+      "region": "na",
+      "title": "Perplexity向付费用户赠送10万点编程智能体额度,价值约1000美元",
+      "summary": "面向Mac/Windows/CLI付费用户加赠Perplexity for Engineering额度,独立于套餐且2027-01-02到期,支持多前沿模型切换与代码审查。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/753.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "2027年全国数据工作会议在京召开,部署深化数据要素赋能人工智能创新发展",
+      "summary": "国家数据局明确2027年九方面重点工作,含深化数据资源开发利用、全国一体化数据市场建设、数据要素赋能AI创新与数据领域国际合作。",
+      "source": "东方财富/国家数据局",
+      "url": "https://finance.eastmoney.com/a/202612253964660972.html"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "成都部署深入实施「人工智能+」行动与激发产业创新活力专项行动",
+      "summary": "成都市委财经委员会第二十次会议强调推动科技创新与产业创新融合、建圈强链,统筹传统产业改造与未来产业前瞻布局。",
+      "source": "新浪财经/成都日报",
+      "url": "https://wap.cj.sina.cn/pc/7x24/5302868"
+    },
     {
       "date": "2026-12-25",
       "tag": "政策",
@@ -10822,8 +10896,12 @@ window.AIHUB_DATA = {
     "url": "https://mp.weixin.qq.com/s/JKpGPlIacwD5PAAM7vNpVg"
   },
   "benchmark": {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "m2Changelog": [
+      {
+        "day": "2026-12-26",
+        "note": "模块二每日检索刷新(窗口 2026-12-25T22:30:03 ~ 2026-12-26T00:00:37):16家聚合平台无可靠目录数/能力/SLA变更,旗舰模型无新发布,6维与modelRank未改;Perplexity赠编程额度属AI实验室营销活动,不计入聚合平台评分。"
+      },
       {
         "day": "2026-12-25",
         "note": "模块二每日检索刷新(窗口 12-24T09:42~12-25T22:05):OpenRouter note 前置12-24新品上架/5项调价与12-24周榜,移动云MoMA note 前置四川Token枢纽中心300+模型/日均万亿Token,火山方舟 note 前置Seedance 2.6与2.6 Flash等上架;16家目录数与既有6维未改,Hy4.1 flash非旗舰且无可靠全6维未入modelRank"
