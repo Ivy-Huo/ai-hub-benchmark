@@ -2,7 +2,7 @@ window.AIHUB_DATA_VERSION = "2026-12-25.1";
 window.AIHUB_HISTORY = [
   {
     "date": "2026-12-25",
-    "note": "每日自动更新(时间窗口 2026-12-24T09:42:20 ~ 2026-12-25T22:05:26,2段,capped=false):新增 16 条动态(12-24×8、12-25×8)。主题:模型与开源(腾讯混元开源Hy4.1 flash含INT4、智源开源BrainToken与Brainμ-MCP、OpenAI声音生成)、聚合与词元经济(中国移动四川Token枢纽中心发布以MoMA为底座接入300+模型日均万亿Token、经济日报词元日均消耗约500万亿)、政策(商务部中美吉隆坡安排延期至2027-07-10、特朗普改口签署S.6088中方反制、欧盟荷兰反对、Meta荷兰智能眼镜禁令、日本8577亿日元物理AI预算)、算力与芯片(SK海力士100亿美元AI基金、沐曦Day 0适配Hy4.1 flash/GLM-5.4)、评测与安全(arXiv 20个Agent基准约5万次rollout审计、DeepRSI v1.1奖励黑客、JFrog发现HF仿冒Qwen4投毒、Anthropic市值站稳2万亿美元)。信源:腾讯混元/商务部/经济日报/证券时报/新华网四川/科技日报/华尔街见闻/凤凰网科技/赛迪网/i10X/arXiv/stcn/AI热报。模块二:OpenRouter/移动云MoMA/火山方舟note前置,16家目录数与6维未改。GitHub 推送:成功(data.js cc29f27a41、.nojekyll 6d9cbb8125,index.html幂等跳过,Pages重建触发)"
+    "note": "每日自动更新(时间窗口 2026-12-24T09:42:20 ~ 2026-12-25T22:05:26,2段,capped=false):新增 16 条动态(12-24×8、12-25×8)。主题:模型与开源(腾讯混元开源Hy4.1 flash含INT4、智源开源BrainToken与Brainμ-MCP、OpenAI声音生成)、聚合与词元经济(中国移动四川Token枢纽中心发布以MoMA为底座接入300+模型日均万亿Token、经济日报词元日均消耗约500万亿)、政策(商务部中美吉隆坡安排延期至2027-07-10、特朗普改口签署S.6088中方反制、欧盟荷兰反对、Meta荷兰智能眼镜禁令、日本8577亿日元物理AI预算)、算力与芯片(SK海力士100亿美元AI基金、沐曦Day 0适配Hy4.1 flash/GLM-5.4)、评测与安全(arXiv 20个Agent基准约5万次rollout审计、DeepRSI v1.1奖励黑客、JFrog发现HF仿冒Qwen4投毒、Anthropic市值站稳2万亿美元)。信源:腾讯混元/商务部/经济日报/证券时报/新华网四川/科技日报/华尔街见闻/凤凰网科技/赛迪网/i10X/arXiv/stcn/AI热报。模块二:OpenRouter/移动云MoMA/火山方舟note前置,16家目录数与6维未改。GitHub 推送:成功(data.js cc29f27a41、.nojekyll 6d9cbb8125,index.html幂等跳过,Pages重建触发) 补充采集:新增9条(12-25×5、12-24×4),重点补齐人工智能法草案上会、网安标委4项内容标识指南征求意见、IDC中国AI云609.7亿、黄仁勋前沿模型公司战略、前沿模型论坛八巨头事故上报、国家算力互联互通科研节点、GLM-5.4 MaaS审查门槛降至10亿美元、LightManip-0与潞晨昇腾世界模型全链路;信源:中国人大网/TC260/IDC/IT之家/财联社/新华网四川/腾讯新闻/量子位/华为计算。"
   },
   {
     "date": "2026-12-24",
@@ -375,6 +375,96 @@ window.AIHUB_HISTORY = [
 ];
 window.AIHUB_DATA = {
   "insights": [
+    {
+      "date": "2026-12-25",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "全国网安标委就4项人工智能生成合成内容标识实践指南公开征求意见",
+      "summary": "网安秘字〔2026〕142号发布,覆盖终端智能助手、智能对话、辅助办公及检测评估,依据《标识办法》与GB 45438-2025,反馈截止2027年1月7日。",
+      "source": "全国网络安全标准化技术委员会",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "cn",
+      "title": "IDC:2026H1中国AI云市场609.7亿元同比增123%,MaaS成核心增量",
+      "summary": "《中国AI云市场半年度追踪2026H1》显示Token调用量同比增超4倍、近50%企业已在生产运行智能体,预计2030年规模达9498.6亿元、CAGR 57%。",
+      "source": "IT之家/IDC",
+      "url": "https://www.ithome.com/1/047/335.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "na",
+      "title": "黄仁勋No Priors访谈:英伟达将成前沿AI模型公司,披露五条开源产品线",
+      "summary": "涵盖语言Nemotron、物理AI Cosmos、机器人Groot、自动驾驶Alpamayo与生物BioNeMo;称Nemotron-4将接近前沿,靠后训练在专业领域形成优势。",
+      "source": "IT之家/科技日报",
+      "url": "https://www.ithome.com/1/047/451.htm"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "英伟达与SpaceXSI加入前沿模型论坛,八巨头共建AI事故上报框架",
+      "summary": "特朗普政府推动行业组织制度化,论坛聘外部法律顾问,拟2027年初推出事故上报框架,类似Hugging Face入侵事件拟纳入,但非监管机构、约束力待明。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2572268"
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "国家算力互联互通科研行业节点在成都启动,工信部披露智算规模同比增1271%",
+      "summary": "工信部《算力互联互通行动计划》唯一国家级科研行业节点由中科院计算机网络信息中心牵头,主攻算力标识与跨域调度;全国算力设施上架率达71.4%。",
+      "source": "东方财富财富号",
+      "url": "https://caifuhao.eastmoney.com/news/20261225182957711762530"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "全国人大常委会法工委:人工智能法草案将于12月28日至31日提请审议",
+      "summary": "12月24日发言人记者会披露,国务院提请审议的人工智能法草案列入常委会第二十六次会议议程,中国AI治理从部门规章升格为基础性立法。",
+      "source": "中国人大网",
+      "url": "http://www.npc.gov.cn/wszb/zzzb64/wzzb64/"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "cn",
+      "title": "智谱GLM-5.4权重上线约4小时后,MaaS商用安全审查营收门槛降至10亿美元",
+      "summary": "许可协议由沿用GLM-5.3的100亿美元下调至10亿美元,面向对外提供推理/微调服务的模型即服务商及其关联方连续12个月总收入,商用前须过安全审查。",
+      "source": "腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261224A0EKNG00"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "cn",
+      "title": "亮源新创发布通用机器人操作模型LightManip-0并开放API邀测",
+      "summary": "采用统一离散动作Token与自回归架构实现跨本体零样本泛化,三种双臂机器人数字孪生同任务平均成功率43.8%(最强对照2.2倍),公测已开放。",
+      "source": "量子位",
+      "url": "https://www.163.com/dy/article/LEU1C5PS0511DSSR.html"
+    },
+    {
+      "date": "2026-12-24",
+      "tag": "开源动态",
+      "cat": "tech",
+      "region": "cn",
+      "title": "潞晨科技联合昇腾基于Colossal-AI打通世界模型训练到评测全链路",
+      "summary": "48卡昇腾Atlas 800T A2集群训练Cosmos3-Edge约1216万片段,端到端算效为海外主流平台官方框架1.48倍、单样本算力租赁成本低约65%,方案已开源。",
+      "source": "IT之家/华为计算",
+      "url": "https://www.163.com/dy/article/LEV1EHN40511B8LM.html"
+    },
     {
       "date": "2026-12-25",
       "tag": "技术趋势",
