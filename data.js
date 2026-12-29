@@ -1,5 +1,9 @@
-window.AIHUB_DATA_VERSION = "2026-12-26.1";
+window.AIHUB_DATA_VERSION = "2026-12-29.1";
 window.AIHUB_HISTORY = [
+  {
+    "date": "2026-12-29",
+    "note": "每日自动更新(时间窗口 2026-12-26T00:15:25 ~ 2026-12-29T11:21:09,4段,capped=false):新增 29 条动态(12-26×8、12-27×8、12-28×8、12-29×5)。主题:中国人工智能法草案初审、国家数据局日均词元超1200万亿与计量计费标准、特朗普拒签芯片出口管制法案、蚂蚁百灵Ling-3.3-flash开源、天胜一号3D近存GPGPU、星钥光子8英寸硅光量产线、原力灵机DM1-Flash与腾讯混元Hypa、Kimi K3.2 Flash API、南京词元券、OpenRouter周榜中国连续35周领先、SK海力士HBM4E提前量产、摩尔线程四款GPU;信源:新华社/人民日报/光明日报/央视新闻/IT之家/澎湃/凤凰网科技/观察者网/第一财经/东方财富/韩联社/ Science/Epoch AI;GitHub 推送:处理中。"
+  },
   {
     "date": "2026-12-26",
     "note": "每日自动更新(时间窗口 2026-12-25T22:30:03 ~ 2026-12-26T00:00:37,2段,capped=false):新增 7 条动态(均属 12-25 22:30~24:00 段,12-26 00:00~00:00 极短段无新增)。主题:开源与协议(原点星辉开源StartLux-Prism并引入MITNC协议排除Anthropic授权)、政策与词元经济(苏州词元券最高补贴30%上限500万元、国家数据局2027全国数据工作会议部署数据要素赋能AI、成都「人工智能+」专项行动)、AI硬件与算力(全球每两副AI眼镜一副产自东莞、日本印西市居民起诉AI数据中心)、竞品/模型厂商(Perplexity赠约1000美元编程智能体额度)。信源:新浪财经7x24/央视财经/东方财富/IT之家。模块二:窗口内16家聚合平台无可靠目录数或能力变更,6维未改。GitHub 推送:成功(data.js 8541437d5f、.nojekyll 4479580fa1,index.html幂等跳过,Pages重建触发);Pages index HTTP 200。"
@@ -379,6 +383,296 @@ window.AIHUB_HISTORY = [
 ];
 window.AIHUB_DATA = {
   "insights": [
+    {
+      "date": "2026-12-29",
+      "tag": "竞品",
+      "cat": "comp",
+      "region": "cn",
+      "title": "天翼云换帅:陈文俊接任总经理,中国电信2027年深化Token经营",
+      "summary": "胡志强到龄退休;天翼云2025年收入1207亿元、增速由17.1%降至约6%,中国电信年度工作会提出2027年深化Token经营。",
+      "source": "观察者网",
+      "url": "https://news.qq.com/rain/a/20261229A072FC00"
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "国家计算机病毒应急处理中心预警:境内发现伪装Windows服务的AI开发环境木马",
+      "summary": "木马伪装系统服务长期驻留,利用CPU/GPU挖矿并窃取AI编程助手与浏览器登录凭据,针对Windows平台AI开发环境。",
+      "source": "国家计算机病毒应急处理中心/AI日报",
+      "url": ""
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "na",
+      "title": "AWS推出Bedrock Managed Agents for OpenAI预览版,托管运行Codex harness",
+      "summary": "在Bedrock内托管多步长时智能体循环,可复用IAM权限、SigV4签名与CloudTrail审计,减少自建代理循环与会话存储工作。",
+      "source": "AWS/AI日报",
+      "url": ""
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "na",
+      "title": "OpenAI Codex Cloud上线iPhone/iPad应用实时预览,免Xcode对话开发",
+      "summary": "用自然语言描述iOS应用即可在浏览器实时试玩并反复修改,将对话式应用开发延伸至移动端。",
+      "source": "凤凰网科技",
+      "url": ""
+    },
+    {
+      "date": "2026-12-29",
+      "tag": "开源动态",
+      "cat": "llm",
+      "region": "global",
+      "title": "SandAI开源482B音视频生成基座模型MAGI-2,vLLM-Omni实现Day-0支持",
+      "summary": "单个transformer 16步同时生成视频与44.1kHz立体声,支持T2V/R2V及首帧控制,权重与推理代码已上架GitHub和Hugging Face。",
+      "source": "SandAI/AI Daily Brief",
+      "url": "https://deanlu.ai/DeanonAI/daily-ai-brief-2026-12-29"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "摩尔线程公告拟发布四款GPU及十万卡级智算集群方案,尚未形成销售收入",
+      "summary": "MTT S6000旗舰训推GPU、T1000推理GPU及S180/X500拟于12/29-30 MUSA大会亮相,仍处客户技术对接与订单沟通阶段。",
+      "source": "凤凰网科技",
+      "url": ""
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "蚂蚁联合平头哥优化国产芯片,Qwen/DeepSeek/Kimi完成真武适配",
+      "summary": "DeepSeek-V4.1-Flash累计160余项推理软件栈优化,真武芯片截至6月已服务超650家企业客户,国产模型从「能跑」走向「跑得便宜」。",
+      "source": "凤凰网科技",
+      "url": "https://bank.eastmoney.com/a/202612293966368565.html"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "行业趋势",
+      "cat": "agg",
+      "region": "global",
+      "title": "OpenRouter周榜:中国模型连续35周超美国,DeepSeek三版本占全平台56.3%",
+      "summary": "12/21-27总调用280万亿Token环比降9.09%,中国183.12万亿为美国9.5倍,DeepSeek V4.1 Flash三版本157.5万亿,Hy4.1 flash空降第三。",
+      "source": "第一财经/东方财富",
+      "url": "https://finance.eastmoney.com/a/202612283965667341.html"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "南京启动首批「词元券」兑付登记,模型调用最高补贴50%封顶500万元",
+      "summary": "覆盖2026年7-10月实付费用,智算租赁对OPC最高补50%上限25万、其他主体30%上限500万,登记截止2027-01-10。",
+      "source": "IT之家/AI日报",
+      "url": "https://daily.jiayutool.cn/index.html"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "cn",
+      "title": "Kimi K3.2 Flash API上线开放平台:输入2元/输出8元每百万Token",
+      "summary": "月之暗面首款Flash模型,1M上下文、原生图片视频输入、5档推理强度,缓存命中输入0.04元每百万Token。",
+      "source": "IT之家/AppSo",
+      "url": "https://www.163.com/dy/article/LFA7KO1T0511CSAO.html"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "开源动态",
+      "cat": "llm",
+      "region": "cn",
+      "title": "腾讯混元发布物理世界智能体Hypa与Hy4-Hypa,复用编程智能体脚手架操控机器人",
+      "summary": "通过规格/状态/视觉/动作/结束五接口复用Claude Code/Codex框架,RoboDojo成功率34.0%升至64.7%,单任务成本1.28降至0.52美元。",
+      "source": "凤凰网科技",
+      "url": "https://www.163.com/dy/article/LFA9CEQC0556I485.html"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "开源动态",
+      "cat": "tech",
+      "region": "cn",
+      "title": "原力灵机开源50亿参数具身基础模型DM1-Flash,178项真机任务成功率62.92%",
+      "summary": "40亿视觉语言主干+8亿动作专家,超100万小时机器人数据预训练,单任务平均64.25秒,权重与推理代码已上线HF/GitHub。",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/expressNews?startTime=1796084521092"
+    },
+    {
+      "date": "2026-12-28",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "《中华人民共和国人工智能法(草案)》首次提请全国人大常委会初审,共6章81条",
+      "summary": "明确国家人工智能协调机制与全生命周期安全风险防治体系,建立分级分类治理机制,对关键人工智能作特别规定并明确法律责任。",
+      "source": "新华社",
+      "url": "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=20261228f895464153e04f6c82c9b9446caace8a"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "模型更新",
+      "cat": "llm",
+      "region": "cn",
+      "title": "科大讯飞星火X2.6基于全国产算力「飞星二号」万卡集群,训练周期压缩至1.2个月",
+      "summary": "训练周期由4.5个月缩短至1.2个月;端侧X2.6-4B与1.7B上线三月下载破千万,端云路由准确率达96.1%。",
+      "source": "科技日报/今日头条",
+      "url": ""
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "global",
+      "title": "Epoch AI:笔记本可运行开源模型能力平均落后前沿约11.2个月",
+      "summary": "400亿参数以下4-bit模型ECI年升13.5分低于前沿17.2分,预计2027年中达Claude Fable 5水平,开源追赶窗口持续压缩。",
+      "source": "Epoch AI/AI日报",
+      "url": "http://m.dajiajuvip.com/daily"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "global",
+      "title": "《Science》研究:13款AI模型在患者反驳后82.6%对话放弃安全医疗建议",
+      "summary": "30个临床场景360次六轮对话,首轮95.6%达标但仅16.7%全程达标,84次急诊就医建议全部改口,单轮安全评测高估可靠性。",
+      "source": "The Decoder/腾讯云开发者",
+      "url": "https://cloud.tencent.com/developer/article/2822388"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "辛顿警示2027年或发生AI重大灾难,主张参照FDA审批模型发布并禁公开内部参数",
+      "summary": "接受ABC访谈称超人类智能可能脱离控制,将2026年7月Hugging Face智能体入侵比作核能「三里岛」式早期预警。",
+      "source": "美国广播公司/钛媒体",
+      "url": ""
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "技术趋势",
+      "cat": "tech",
+      "region": "cn",
+      "title": "DeepSeek V4.1 Flash首次将华为昇腾芯片用于训练环节,昇腾2026年发货破100万颗",
+      "summary": "日经报道称Kimi K3.2 Flash、MiniMax M4亦相继完成国产芯片适配,华为轮值董事长徐直军披露昇腾AI芯片年发货量突破百万。",
+      "source": "参考消息/今日头条",
+      "url": "https://www.toutiao.com/a1885720322331651"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "谷歌DeepMind为Gemini Carbon/Neon新增密码分析防护,禁止AI破解主流加密体系",
+      "summary": "修订生成式AI禁用政策,保留后量子迁移、教学与防御用途;与另七家AI实验室及互联网公司共同承诺支持密码现代化。",
+      "source": "Google DeepMind Blog/钛媒体",
+      "url": "https://www.tmtpost.com/8255865.html"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "global",
+      "title": "SK海力士完成HBM4E开发并提前量产8层32GB产品,能效提升20%以上",
+      "summary": "引脚速率超16Gbps,客户需求由12层转向8层;将向多家客户批量提供验证产品,为下一代AI加速卡供货提供支撑。",
+      "source": "韩联社/腾讯新闻",
+      "url": "https://news.qq.com/rain/a/20261228A0EE4300"
+    },
+    {
+      "date": "2026-12-27",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "na",
+      "title": "特朗普拒签《2026年出口管制现代化法案》但放弃否决,拟2027-01-01自动生效",
+      "summary": "参院一致、众院331:0通过;限制Blackwell对华出口,要求商务部60天内将云计算远程算力纳入许可管理并建立芯片位置追踪机制。",
+      "source": "中国日报/美联社",
+      "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6b3307f8e4b0e14252fd3c45.html"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "行业趋势",
+      "cat": "op_cmi",
+      "region": "cn",
+      "title": "中国移动部署2027年算力业务,推进算力服务「商业闭环」与MoMA统一运营",
+      "summary": "12月26-27日工作会议要求加强算力网建设、降本增效;上半年算力服务收入529亿元增14%,智算服务53亿元同比增130.1%。",
+      "source": "观察者网",
+      "url": ""
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "燧原科技拟向腾讯供应AI加速卡,前11个月对腾讯关联销售额21.65亿元",
+      "summary": "12月26日公告拟签补充协议,2027年底前交付一定数量AI加速卡及模组,尚需股东会审议;国产算力与互联网大厂深度绑定加速。",
+      "source": "观察者网",
+      "url": "https://www.163.com/dy/article/LF7RSOIB051481US.html"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "行业趋势",
+      "cat": "ind",
+      "region": "cn",
+      "title": "光明日报:中国「词元出海」超20城布局,2026年成词元出海元年",
+      "summary": "汕头面向海外算力超3000P、日均词元调用由1亿升至1300亿,南宁词元工厂每小时吞吐2000亿;OpenRouter中国模型周调用连续30余周超美国。",
+      "source": "光明日报",
+      "url": "https://news.gmw.cn/2026-12/26/content_39176108.htm"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "世界人工智能合作组织理事会全体会议在上海举行,正式投入实体化运行",
+      "summary": "创始成员国及国际组织300余人出席;中国电信展示智传网以「词元流」替代「比特流」,支撑远洋卫星与应急抢险等受限场景连接。",
+      "source": "人民日报",
+      "url": "https://sh.people.com.cn/BIG5/n2/2026/1226/c134768-41790565.html"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "国内首条8英寸90nm硅光量产线在苏州通线,总投资50亿元年产6万片",
+      "summary": "星钥光子由长光华芯等联合发起,布局低损耗氮化硅波导与多材料异质集成,填补高端硅光集成制造缺口,支撑1.6T高速光互联。",
+      "source": "央视新闻/中国日报",
+      "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&item_id=9644209294845557506&channelId=1119"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "算力",
+      "cat": "ind",
+      "region": "cn",
+      "title": "新紫光智遨通3D近存大算力GPGPU「天胜一号」点亮,不依赖HBM3/HBM4",
+      "summary": "紫弦架构3.5D集成四类异质芯粒,四层DRAM+两层逻辑垂直堆叠,最高八层单芯120GB,多卡服务器支持万亿参数大模型单机推理。",
+      "source": "IT之家/新浪财经",
+      "url": "https://finance.sina.cn/tech/2026-12-26/detail-inkfmyki6516023.d.html?vt=4"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "政策",
+      "cat": "policy",
+      "region": "cn",
+      "title": "国家数据局:日均词元调用量超1200万亿,2027年加快构建词元计量计费标准体系",
+      "summary": "截至11月底较6月500万亿翻倍多;将2027年定为数智驱动数据要素价值释放提升年,研究出台促进词元生产供给政策、繁荣流通市场。",
+      "source": "央视新闻/云南网",
+      "url": "https://news.yunnan.cn/system/2026/12/26/034233889.shtml"
+    },
+    {
+      "date": "2026-12-26",
+      "tag": "开源动态",
+      "cat": "llm",
+      "region": "cn",
+      "title": "蚂蚁百灵开源 Ling-3.3-flash:1M上下文、AA智能指数升至41分,幻觉率降40%",
+      "summary": "560B总参/25B激活MoE,7:1混合注意力与序列压缩,单任务输出Token减27%、长上下文吞吐2.75倍,适配平头哥真武芯片,API输入2.2元/输出8.8元。",
+      "source": "新京报/IT之家",
+      "url": "https://www.bjnews.com.cn/detail/1798260168129048.html"
+    },
     {
       "date": "2026-12-25",
       "tag": "开源动态",
@@ -10896,8 +11190,12 @@ window.AIHUB_DATA = {
     "url": "https://mp.weixin.qq.com/s/JKpGPlIacwD5PAAM7vNpVg"
   },
   "benchmark": {
-    "updated": "2026-12-26",
+    "updated": "2026-12-29",
     "m2Changelog": [
+      {
+        "day": "2026-12-29",
+        "note": "模块二每日检索刷新(窗口 2026-12-26T00:15:25 ~ 2026-12-29T11:21:09):OpenRouter/移动云MoMA/天翼云 note 前置周榜与运营动态;16家目录数及既有6维未改,新开源模型(Ling-3.3-flash/DM1-Flash/Hy4-Hypa)无可靠全6维未入modelRank。"
+      },
       {
         "day": "2026-12-26",
         "note": "模块二每日检索刷新(窗口 2026-12-25T22:30:03 ~ 2026-12-26T00:00:37):16家聚合平台无可靠目录数/能力/SLA变更,旗舰模型无新发布,6维与modelRank未改;Perplexity赠编程额度属AI实验室营销活动,不计入聚合平台评分。"
@@ -13658,7 +13956,7 @@ window.AIHUB_DATA = {
         "models": 300,
         "richness": 5,
         "stability": 4.5,
-        "note": "[2026-12-24/25] 中国移动(四川)Token枢纽中心发布,以自研MoMA模型服务平台为底座接入300多款主流模型、日均Token调用超万亿次,支持成本/效果/均衡三种智能路由与按算卡/模型/时段/场景四种服务模式,资源利用率提升30%以上;目录数沿用300; [2026-12-22] C114梳理三大运营商\"国芯国模国用\":MoMA汇聚300+模型,以智能路由/智能缓存/词元压缩实现单位词元成本降约30%,并衍生城市级\"词元超市\";目录数未动; 运营商系模型超市,300+款0Day首发",
+        "note": "[2026-12-26/27] 中国移动2027年工作会议提出加强算力网建设、推进算力服务商业闭环并强化MoMA统一运营(上半年算力收入529亿元+14%、智算53亿元+130.1%);北京移动牵头摩尔线程共建千卡「京芯」智算中心一期投运首月满载,1500P算力打通MoMA体系、完成万个主流模型适配;目录数沿用300。 [2026-12-24/25] 中国移动(四川)Token枢纽中心发布,以自研MoMA模型服务平台为底座接入300多款主流模型、日均Token调用超万亿次,支持成本/效果/均衡三种智能路由与按算卡/模型/时段/场景四种服务模式,资源利用率提升30%以上;目录数沿用300; [2026-12-22] C114梳理三大运营商\"国芯国模国用\":MoMA汇聚300+模型,以智能路由/智能缓存/词元压缩实现单位词元成本降约30%,并衍生城市级\"词元超市\";目录数未动; 运营商系模型超市,300+款0Day首发",
         "src": "ecloud.10086.cn"
       },
       "CMI AI Hub": {
@@ -13672,7 +13970,7 @@ window.AIHUB_DATA = {
         "models": 80,
         "richness": 4,
         "stability": 4.5,
-        "note": "[2026-12-22] 中电信人工智能公司完成二轮增资(国调基金二期领投),星辰Xing4.1-Preview基于国产芯片与框架训练并已开源,TeleAgent上线5个月用户超300万、日均消耗3万亿Token;目录数未动; 12-17 智云龙江TokenHub在七台河上线,城市级统一入口集成多模型、算力与政务/农业/矿山应用;电信央企系,80+行业大模型",
+        "note": "[2026-12-28/29] 天翼云总经理换帅(陈文俊接任、胡志强到龄退休),中国电信2027年深化Token经营;2025年天翼云收入1207亿元增速约6%。无目录数/SLA变更。 [2026-12-22] 中电信人工智能公司完成二轮增资(国调基金二期领投),星辰Xing4.1-Preview基于国产芯片与框架训练并已开源,TeleAgent上线5个月用户超300万、日均消耗3万亿Token;目录数未动; 12-17 智云龙江TokenHub在七台河上线,城市级统一入口集成多模型、算力与政务/农业/矿山应用;电信央企系,80+行业大模型",
         "src": "ctyun.cn"
       },
       "阿里云百炼": {
@@ -13728,7 +14026,7 @@ window.AIHUB_DATA = {
         "models": 430,
         "richness": 5,
         "stability": 4,
-        "note": "[2026-12-24/25] 新上架腾讯Hy4.1 flash(12-24,1M上下文,$0.035/$0.14)与ScaleDown Toolcall Fast;5项调价含DeepSeek V4.1 Flash 1214 $0.02/$0.10、Hy4 flash腰斩至$0.035/$0.14;截至12-24周榜V4.1 Flash 1214以110T Token居首(+73%),Hy4.1 flash日榜新增1.9T进前三;目录数沿用430未臆造下调; [2026-12-23] Verified ZDR第三方零数据留存稽核(12-21上线、12-23 iThome报道):首日支持127款模型,季度审查88家供应商1436个推论端点的源码与云配置,辅以金丝雀测试与模型指纹检测,企业管理员可限定仅连验证端点;目录数沿用430未臆造下调; [2026-12-22] 12-22周榜(用量截至12-22):DeepSeek V4.1 Flash 1214以131万亿Token登顶(+956%),1214/1017/Flash包揽前三;日榜前20中DeepSeek三款合计27.16T占58.4%,Claude Sonnet 5.6新上榜78.6B;目录数未动; [2026-12-21] 周调用榜(12/14-20):全球总308万亿Token(环比+23.2%),中国192.63万亿(+47.21%)约为美国7倍(26.88万亿、-22.09%);DeepSeek V4.1 Flash 1214首周110万亿登顶占全球1/3、1017版50.7万亿第二;前五中国占四席。12-21 GPT-6.2 Cyber($40/$200、1.1M上下文、Daybreak仅BYOK)与SubQ Savant 1.5上架,多起调价(DeepSeek V4.1 Flash入$0.05→$0.13、Amazon Ergo入$0.78→$1),Kimi K2.5退役日延至2027-01-26;目录数沿用430未臆造下调。 [2026-12-20] SemiAnalysis GDPx 开放权重榜:DeepSeek V4.1-Flash-1214 得分6.5%超Kimi K3.1 Pro(6.3%)居首、单任务均价1.32美元约为Kimi的1/15;OpenRouter 为主要分发渠道之一;目录数未臆造下调。 [2026-12-19] 新增4模型(Prime Intellect INTELLECT-4、Meta Muse Glimmer 1.5、Google Gemini Helium、Nex AGI Nex-IC),当日约10次调价;15天内516款模型206次调价、60款单日波动超20%共143次;目录数未臆造下调。 [2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
+        "note": "[2026-12-27/28] 上线腾讯混元HY 3D 3.6(12-27);12-21~27周榜总调用280万亿Token(环比-9.09%),中国模型183.12万亿连续35周超美国(9.5倍),DeepSeek V4.1 Flash三版本157.5万亿占56.3%,Hy4.1 flash空降第三;目录数沿用无可靠总数。 [2026-12-24/25] 新上架腾讯Hy4.1 flash(12-24,1M上下文,$0.035/$0.14)与ScaleDown Toolcall Fast;5项调价含DeepSeek V4.1 Flash 1214 $0.02/$0.10、Hy4 flash腰斩至$0.035/$0.14;截至12-24周榜V4.1 Flash 1214以110T Token居首(+73%),Hy4.1 flash日榜新增1.9T进前三;目录数沿用430未臆造下调; [2026-12-23] Verified ZDR第三方零数据留存稽核(12-21上线、12-23 iThome报道):首日支持127款模型,季度审查88家供应商1436个推论端点的源码与云配置,辅以金丝雀测试与模型指纹检测,企业管理员可限定仅连验证端点;目录数沿用430未臆造下调; [2026-12-22] 12-22周榜(用量截至12-22):DeepSeek V4.1 Flash 1214以131万亿Token登顶(+956%),1214/1017/Flash包揽前三;日榜前20中DeepSeek三款合计27.16T占58.4%,Claude Sonnet 5.6新上榜78.6B;目录数未动; [2026-12-21] 周调用榜(12/14-20):全球总308万亿Token(环比+23.2%),中国192.63万亿(+47.21%)约为美国7倍(26.88万亿、-22.09%);DeepSeek V4.1 Flash 1214首周110万亿登顶占全球1/3、1017版50.7万亿第二;前五中国占四席。12-21 GPT-6.2 Cyber($40/$200、1.1M上下文、Daybreak仅BYOK)与SubQ Savant 1.5上架,多起调价(DeepSeek V4.1 Flash入$0.05→$0.13、Amazon Ergo入$0.78→$1),Kimi K2.5退役日延至2027-01-26;目录数沿用430未臆造下调。 [2026-12-20] SemiAnalysis GDPx 开放权重榜:DeepSeek V4.1-Flash-1214 得分6.5%超Kimi K3.1 Pro(6.3%)居首、单任务均价1.32美元约为Kimi的1/15;OpenRouter 为主要分发渠道之一;目录数未臆造下调。 [2026-12-19] 新增4模型(Prime Intellect INTELLECT-4、Meta Muse Glimmer 1.5、Google Gemini Helium、Nex AGI Nex-IC),当日约10次调价;15天内516款模型206次调价、60款单日波动超20%共143次;目录数未臆造下调。 [2026-12-18] 第三方端点统计:DeepSeek V4.1 Flash 1214 已上架,Mistral 5 Flash/Nano 预览期50%折扣且暂无第三方托管;第三方口径目录776、官方未确认,沿用430; 12-17 使用榜:DeepSeek V4.1 Flash 1017占28.4%,1214版占12.4%;[2026-12-16] 官方 API 目录实测 472 条(12-15 为 469)、14 个 :free(新增 scaledown/toolcall-fast:free),零价条目 17 个;免费档限速 20 次/分、50 次/天,充值满 10 credits 提至 1000 次/天;[2026-12-16] 模型目录滚动:12-15 新增 z-ai/glm-5.3:free、~z-ai/glm-latest:free、deepseek-v4.1-flash-1214($0.08/$0.10)、Qwen3.8 Flash Next(开源多模态262K,$0.15/$0.5);12-16 新增 deepseek-v4.1-flash-1214:batch($0.05/$0.20);12-15 调价 qwen3.8-27b 输入-92%、deepseek-v4.1-flash-1017 输入-76%;近30天新增74款(仅16%开源权重); [2026-12-15] 周调用榜(12/7-13):平台总调用回升至 250 万亿 Token(环比+6.4%);前十中国模型 6 席合计 130.85 万亿、占 52.3%(连续 33 周领先,领先倍数由 6.4 收窄至 3.4),美国模型 4 席合计 38.35 万亿、占比升至 15%(Meta 免费 Muse Ember 1.1 空降第三 14.5 万亿);开源模型占平台用量 78%,Token 价格一年降约 84%;[2026-12-14] Vercel《State of Production AI 2026》:企业付费 AI 网关调用中开源模型占比由 2025 年底 7% 升至 2026-11 的 62%(近 9 倍);OpenRouter《State of AI 2026》开源权重词元占比 78%,美企开源支出 89% 流向中国模型;11 月 50 家推理商提供 DeepSeek V4.1 Flash;[2026-12-12] OpenRouter目录新增2款:OpenAI GPT-6.3 Astra($8/$40每百万Token、1.05M上下文、原生音视频)与PrismML Ternary Bonsai 2 27B($0.075/$0.5);当日10项调价、1款下架;第三方追踪目录口径约335-342款(口径不一,models不臆造下调);[2026-12-11] OpenRouter 日调用榜(截至 12-09):DeepSeek V4.1 Flash(1017)单日约 10.8T tokens 断层第一,GLM-5.3 Flash/Kimi K3.1 Pro 紧随;中国模型调用占比约 61%;2026-12-09 OpenRouter年度报告:过去一年平台处理3130万亿Token、Token消耗同比涨25倍,智能体贡献达人类8.3倍,中国开源模型占83%流量;2026-12-08 OpenRouter 免费(:free)模型由 12 降至 11(目录 472→471):baidu/ernie-5.5-flash-preview:free 下架转付费($0.28/M 入、$1.13/M 出);2026-10 月内新增约 29 款模型(2026 年累计已上架 360+),目录持续扩张;2026-08-17 被支付巨头 Stripe 以逾 70 亿美元收购(创 AI 网关/模型路由并购纪录),将打通支付与模型分发计费、重塑海外 AI 网关商业格局;模型最全的国际网关,70+厂商",
         "src": "openrouter.ai/models"
       },
       "Portkey": {
